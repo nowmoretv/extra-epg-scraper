@@ -33,11 +33,6 @@
   <channel id="La1.es.scraper">
     <display-name>La 1</display-name>
   </channel>
-  <programme start="20261127220000 +0000" stop="20261127230000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">STUDIO: SIDELINE</title>
-    <desc lang="hr">SIDELINE</desc>
-    <category lang="hr">NFL</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128010000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">KVALIFIKACIJE ZA SP: SLOVENIJA - FINSKA</title>
     <desc lang="hr">SLOVENIJA - FINSKA</desc>
@@ -113,19 +108,19 @@
     <desc lang="hr">INTER - GENOA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261128220000 +0000" stop="20261129000000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">ARGENTINSKA LIGA: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261128220000 +0000" stop="20261129000000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">ARGENTINSKA LIGA: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="ArenaSport1.hr.scraper">
+  <programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
     <desc lang="hr">SAŽETAK</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
+    <desc lang="hr">SAŽETAK</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261128230000 +0000" stop="20261129010000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">ARGENTINSKA LIGA: VELEZ - INDEPENDIENTE</title>
+    <desc lang="hr">VELEZ - INDEPENDIENTE</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261129010000 +0000" stop="20261129040000 +0000" channel="ArenaSport1.hr.scraper">
@@ -202,11 +197,6 @@
     <title lang="hr">NHL: BOSTON - VANCOUVER</title>
     <desc lang="hr">BOSTON - VANCOUVER</desc>
     <category lang="hr">Hokej na ledu</category>
-  </programme>
-  <programme start="20261127220000 +0000" stop="20261128000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">CHAMPIONSHIP: SOUTHAMPTON - MIDDLESBROUGH</title>
-    <desc lang="hr">SOUTHAMPTON - MIDDLESBROUGH</desc>
-    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261128000000 +0000" stop="20261128013000 +0000" channel="ArenaSport2.hr.scraper">
     <title lang="hr">LIGA PRVAKA Ž: PODRAVKA - BISTRITA</title>
@@ -353,11 +343,6 @@
     <desc lang="hr">SAN FRANCISCO - SEATTLE</desc>
     <category lang="hr">Američki nogomet</category>
   </programme>
-  <programme start="20261127220000 +0000" stop="20261127230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
-    <desc lang="hr">NEUSPJEH PRVAKA</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128010000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">FRANCUSKA LIGA: BREST - PARIS FC</title>
     <desc lang="hr">BREST - PARIS FC</desc>
@@ -404,8 +389,8 @@
     <category lang="hr">Dokumentarni film</category>
   </programme>
   <programme start="20261128123000 +0000" stop="20261128143000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">WWIN LIGA BIH: TBD</title>
-    <desc lang="hr">TBD</desc>
+    <title lang="hr">WWIN LIGA BIH: SLOGA - RADNIK</title>
+    <desc lang="hr">SLOGA - RADNIK</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261128143000 +0000" stop="20261128150000 +0000" channel="ArenaSport3.hr.scraper">
@@ -519,14 +504,9 @@
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">ARGENTINSKA LIGA: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261127210000 +0000" stop="20261127230000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">NHL: ANAHEIM - LA KINGS</title>
-    <desc lang="hr">ANAHEIM - LA KINGS</desc>
-    <category lang="hr">Hokej na ledu</category>
+    <title lang="hr">RED BULL: LETHAL SHOOTER</title>
+    <desc lang="hr">LETHAL SHOOTER</desc>
+    <category lang="hr">Dokumentarni film</category>
   </programme>
   <programme start="20261127230000 +0000" stop="20261128010000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">ABA LIGA: PARTIZAN - DUBAI</title>
@@ -668,11 +648,6 @@
     <desc lang="hr">SABADELL - JADRAN HN</desc>
     <category lang="hr">Vaterpolo</category>
   </programme>
-  <programme start="20261127220000 +0000" stop="20261127230000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: FARUL - U CLUJ</title>
-    <desc lang="hr">FARUL - U CLUJ</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128130000 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -738,11 +713,6 @@
     <desc lang="hr">REDZONE</desc>
     <category lang="hr">Američki nogomet</category>
   </programme>
-  <programme start="20261127220000 +0000" stop="20261127230000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: RAKOW - PIAST</title>
-    <desc lang="hr">RAKOW - PIAST</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128140000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -794,8 +764,8 @@
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">SUPER LIGA SRBIJE: TBD</title>
-    <desc lang="hr">TBD</desc>
+    <title lang="hr">SUPER LIGA SRBIJE: ŽELEZNIČAR - OFK BEOGRAD</title>
+    <desc lang="hr">ŽELEZNIČAR - OFK BEOGRAD</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="ArenaSport6.hr.scraper">
@@ -811,11 +781,6 @@
   <programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">POLJSKA LIGA: LEGIA - WIECZYSTA</title>
     <desc lang="hr">LEGIA - WIECZYSTA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261127220000 +0000" stop="20261128000000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: ARSENAL - BORUSSIA DORTMUND</title>
-    <desc lang="hr">ARSENAL - BORUSSIA DORTMUND</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261128000000 +0000" stop="20261128020000 +0000" channel="ArenaSport7.hr.scraper">
@@ -983,11 +948,6 @@
     <desc lang="hr">CLUB BRUGGE - LIVERPOOL</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261127220000 +0000" stop="20261127230000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: DIPLOMAT</title>
-    <desc lang="hr">DIPLOMAT</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128010000 +0000" channel="ArenaSport8.hr.scraper">
     <title lang="hr">WBC WELTERWEIGHT WORLD CHAMPIONSHIP: PACQUIAO - BARRIOS</title>
     <desc lang="hr">PACQUIAO - BARRIOS</desc>
@@ -1133,11 +1093,6 @@
     <desc lang="hr">KENNY</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261126230000 +0000" stop="20261127230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
-  </programme>
   <programme start="20261127230000 +0000" stop="20261128180000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -1153,30 +1108,35 @@
     <desc lang="hr">FCSB - CSIKSZEREDA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261128230000 +0000" stop="20261129230000 +0000" channel="ArenaSport9.hr.scraper">
+  <programme start="20261128230000 +0000" stop="20261129143000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
+  </programme>
+  <programme start="20261129143000 +0000" stop="20261129230000 +0000" channel="ArenaSport9.hr.scraper">
+    <title lang="hr">SUPER LIGA SRBIJE: NOVI PAZAR - CRVENA ZVEZDA</title>
+    <desc lang="hr">NOVI PAZAR - CRVENA ZVEZDA</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261129163000 +0000" stop="20261129230000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">WWIN LIGA BIH: BORAC - SARAJEVO</title>
     <desc lang="hr">BORAC - SARAJEVO</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261126230000 +0000" stop="20261127230000 +0000" channel="ArenaSport10.hr.scraper">
+  <programme start="20261127230000 +0000" stop="20261128173000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261127230000 +0000" stop="20261128230000 +0000" channel="ArenaSport10.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
+  <programme start="20261128173000 +0000" stop="20261128230000 +0000" channel="ArenaSport10.hr.scraper">
+    <title lang="hr">SUPER LIGA SRBIJE: PARTIZAN - RADNIČKI NIŠ</title>
+    <desc lang="hr">PARTIZAN - RADNIČKI NIŠ</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261127230000 +0000" stop="20261128230000 +0000" channel="ArenaSport10.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
+  <programme start="20261128173000 +0000" stop="20261128230000 +0000" channel="ArenaSport10.hr.scraper">
+    <title lang="hr">SUPER LIGA SRBIJE: PARTIZAN - RADNIČKI NIŠ</title>
+    <desc lang="hr">PARTIZAN - RADNIČKI NIŠ</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261128230000 +0000" stop="20261129230000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
@@ -1188,57 +1148,11 @@
     <desc lang="hr">LEGIA - WIECZYSTA KRAKOW</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261128055900 +0000" stop="20261128090000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261128090000 +0000" stop="20261128093000 +0000" channel="La1.es.scraper">
-    <title lang="es">Audiencia abierta</title>
-    <desc lang="es">Espacio de servicio público sobre la jefatura del Estado, la Corona y la Monarquía parlamentaria. Cada semana, el programa informa sobre las principales actividades del Rey como Jefe del Estado, dando a conocer en profundidad sus competencias y su actividad oficial.</desc>
-  </programme>
-  <programme start="20261128093000 +0000" stop="20261128100000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="La1.es.scraper">
-    <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Un entrañable viaje alrededor de los personajes que nos han dejado en los último tiempos y que han ascendido al Olimpo de nuestro recuerdo. Olivia Newton John, Jerry Lee Lewis, Irene Cara, Franco Battiato, Vangelis, Vicente Fernández, Lalo Rodríguez, entre otros.</desc>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-  </programme>
-  <programme start="20261128110000 +0000" stop="20261128120500 +0000" channel="La1.es.scraper">
-    <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">El mes de agosto se despide con una selección de canciones que recopila la mejor música de baile que se ha hecho en España en todas las décadas.</desc>
-    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
-    <episode-num system="onscreen">S01E09</episode-num>
-  </programme>
-  <programme start="20261128120500 +0000" stop="20261128135500 +0000" channel="La1.es.scraper">
-    <title lang="es">D Corazón</title>
-    <desc lang="es">Anne Igartiburu y Jordi González hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.</desc>
-    <episode-num system="xmltv_ns">0.292.0/1</episode-num>
-    <episode-num system="onscreen">S01E293</episode-num>
-  </programme>
-  <programme start="20261128135500 +0000" stop="20261128144500 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1 Fin de Semana</title>
-    <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
-  </programme>
-  <programme start="20261128144500 +0000" stop="20261128145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261128145000 +0000" stop="20261128145500 +0000" channel="La1.es.scraper">
-    <title lang="es">La suerte en tus manos</title>
-    <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
-  </programme>
-  <programme start="20261128145500 +0000" stop="20261128165500 +0000" channel="La1.es.scraper">
-    <title lang="es">El mayordomo (The Butler)</title>
-    <desc lang="es">Cecil Gaines es un joven que trata de escapar de la segregación racial del Sur de Estados Unidos en busca de una vida mejor. A lo largo de su arduo viaje a la madurez, Cecil adquiere habilidades inestimables que le permiten acceder a una oportunidad única en la vida: un trabajo como mayordomo en la Casa Blanca. Allí, Cecil se convierte en testigo directo de la historia y del funcionamiento interno del Despacho Oval, mientras se gesta el movimiento por los derechos civiles, se producen los asesinatos de John F. Kennedy y Martin Luther King, comienza la Guerra de Vietnam y estalla el escándalo del Watergate. Sin embargo, la dedicación de Cecil a su trabajo comienza a distanciarlo de su esposa Gloria y crea conflictos con su hijo Louis.</desc>
-  </programme>
-  <programme start="20261128165500 +0000" stop="20261128190000 +0000" channel="La1.es.scraper">
+  <programme start="20261128165800 +0000" stop="20261128190200 +0000" channel="La1.es.scraper">
     <title lang="es">Tomates verdes fritos</title>
     <desc lang="es">Cuatro actrices de lujo (Kathy Bates, Jessica Tandy, Mary Stuart Masterson y Mary-Louise Parker) dan vida a las poderosas protagonistas de esta emotiva comedia dramática ambientada en dos épocas diferentes. Por una parte, Kathy Bates da vida Evelyn, un ama de casa de finales del siglo XX descontenta con su vida e ignorada por su marido. En una visita a una residencia de ancianos, Evelyn entabla amistad con la octogenaria Ninny (Jessica Tandy), quien comienza a contarle historias de su juventud, unas historias que, poco a poco, darán a Evelyn una nueva dirección por la que hacer circular su vida. La otra parte de la película la componen las narraciones de Ninny, basadas en la amistad entre dos mujeres durante la década de 1920. Una es Idgie (Mary Stuart Masterson), una chica independiente que dirige un restaurante local; la otra es Ruth (Mary-Louise Parker), una joven que ha abandonado a su marido, que la maltrataba.</desc>
   </programme>
-  <programme start="20261128190000 +0000" stop="20261128195500 +0000" channel="La1.es.scraper">
+  <programme start="20261128190200 +0000" stop="20261128195500 +0000" channel="La1.es.scraper">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Programa de entretenimiento para los fines de semana.</desc>
     <episode-num system="xmltv_ns">0.16.0/1</episode-num>
@@ -1288,6 +1202,9 @@
   </programme>
   <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="La1.es.scraper">
     <title lang="es">D Corazón</title>
+    <desc lang="es">Anne Igartiburu y Jordi González hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.</desc>
+    <episode-num system="xmltv_ns">0.293.0/1</episode-num>
+    <episode-num system="onscreen">S01E294</episode-num>
   </programme>
   <programme start="20261129135500 +0000" stop="20261129144500 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario 1 Fin de Semana</title>
@@ -1307,18 +1224,31 @@
   </programme>
   <programme start="20261129165500 +0000" stop="20261129183000 +0000" channel="La1.es.scraper">
     <title lang="es">Grace de Mónaco</title>
-    <desc lang="es">Cine</desc>
+    <desc lang="es">En 1956, en su momento de mayor éxito, Grace Kelly abandona su triunfal carrera como actriz de Hollywood para casarse con el príncipe Rainiero de Mónaco. Seis años después, en 1962, el director Alfred Hitchcock le ofrece la oportunidad de volver al cine para protagonizar su nueva película, "Marnie, la ladrona". Grace se encuentra, de pronto, en una encrucijada entre sus dos vidas, aún más intrincada debido a las amenazas francesas a la soberanía monegasca. Olivier Dahan dirige este 'biopic' sobre la actriz Grace Kelly -también conocida como princesa Gracia Patricia de Mónaco-, a la que da vida Nicole Kidman. También intervienen en el filme, entre otros, Tim Roth, Frank Langella, Paz Vega, Parker Posey, Milo Ventimiglia y Derek Jacobi.</desc>
   </programme>
   <programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="La1.es.scraper">
     <title lang="es">La gran decisión</title>
-    <desc lang="es">Cine</desc>
+    <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <episode-num system="onscreen">S01E07</episode-num>
+  </programme>
+  <programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="La1.es.scraper">
+    <title lang="es">La gran decisión</title>
+    <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <episode-num system="onscreen">S01E07</episode-num>
   </programme>
   <programme start="20261129190000 +0000" stop="20261129220000 +0000" channel="La1.es.scraper">
     <title lang="es">La gran decisión</title>
+    <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <episode-num system="onscreen">S01E08</episode-num>
   </programme>
   <programme start="20261129220000 +0000" stop="20261130010000 +0000" channel="La1.es.scraper">
     <title lang="es">La gran decisión</title>
-    <desc lang="es">Cine</desc>
+    <desc lang="es">Los servicios informativos de TVE hacen un seguimiento de las elecciones generales del 29N, desde los debates a los sondeos, resultados y los principales focos de interés.</desc>
+    <episode-num system="xmltv_ns">0.8.0/1</episode-num>
+    <episode-num system="onscreen">S01E09</episode-num>
   </programme>
   <programme start="20261130010000 +0000" stop="20261130023500 +0000" channel="La1.es.scraper">
     <title lang="es">Mentes peligrosas</title>
