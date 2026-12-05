@@ -33,11 +33,6 @@
   <channel id="La1.es.scraper">
     <display-name>La 1</display-name>
   </channel>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">STUDIO: SIDELINE</title>
-    <desc lang="hr">SIDELINE</desc>
-    <category lang="hr">NFL</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">CHAMPIONSHIP: SHEFFIELD UTD - WEST HAM</title>
     <desc lang="hr">SHEFFIELD UTD - WEST HAM</desc>
@@ -213,11 +208,6 @@
     <desc lang="hr">RIVER PLATE - INDEPENDIENTE</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">COPPA ITALIA: JUVENTUS - SASSUOLO</title>
-    <desc lang="hr">JUVENTUS - SASSUOLO</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261205000000 +0000" stop="20261205013000 +0000" channel="ArenaSport2.hr.scraper">
     <title lang="hr">LIGA PRVAKA M: SPORTING - BARCEČONA</title>
     <desc lang="hr">SPORTING - BARCEČONA</desc>
@@ -284,14 +274,14 @@
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">NHL: ST. LOUIS - NASHVILLE</title>
-    <desc lang="hr">ST. LOUIS - NASHVILLE</desc>
-    <category lang="hr">Hokej na ledu</category>
+    <title lang="hr">PREMIER LEAGUE: LEEDS - IPSWICH</title>
+    <desc lang="hr">LEEDS - IPSWICH</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">NHL: ST. LOUIS - NASHVILLE</title>
-    <desc lang="hr">ST. LOUIS - NASHVILLE</desc>
-    <category lang="hr">Hokej na ledu</category>
+    <title lang="hr">PREMIER LEAGUE: LEEDS - IPSWICH</title>
+    <desc lang="hr">LEEDS - IPSWICH</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206013000 +0000" channel="ArenaSport2.hr.scraper">
     <title lang="hr">LIGA PRVAKA M: VESZPREM - MELSUNGEN</title>
@@ -352,11 +342,6 @@
     <title lang="hr">NFL: MINNESOTA - CAROLINA</title>
     <desc lang="hr">MINNESOTA - CAROLINA</desc>
     <category lang="hr">Američki nogomet</category>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
-    <desc lang="hr">NEUSPJEH PRVAKA</desc>
-    <category lang="hr">Emisija</category>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">FRANCUSKA LIGA: TOULOUSE - RENNES</title>
@@ -523,11 +508,6 @@
     <desc lang="hr">NEUSPJEH PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: BARCELONETA - JADRAN ST</title>
-    <desc lang="hr">BARCELONETA - JADRAN ST</desc>
-    <category lang="hr">Vaterpolo</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">ABA LIGA: IGOKEA - CIBONA</title>
     <desc lang="hr">IGOKEA - CIBONA</desc>
@@ -673,11 +653,6 @@
     <desc lang="hr">PITTSBURGH - SAN JOSE</desc>
     <category lang="hr">Hokej na ledu</category>
   </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: OTELUL - UTA</title>
-    <desc lang="hr">OTELUL - UTA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205134500 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -758,11 +733,6 @@
     <desc lang="hr">REDZONE</desc>
     <category lang="hr">Američki nogomet</category>
   </programme>
-  <programme start="20261204221500 +0000" stop="20261204230000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: WIECZYSTA - KORONA</title>
-    <desc lang="hr">WIECZYSTA - KORONA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205130000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -831,11 +801,6 @@
   <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">POLJSKA LIGA: RADOMIAK - RAKOW</title>
     <desc lang="hr">RADOMIAK - RAKOW</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: SPORTING - MANCHESTER UNITED</title>
-    <desc lang="hr">SPORTING - MANCHESTER UNITED</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261205000000 +0000" stop="20261205020000 +0000" channel="ArenaSport7.hr.scraper">
@@ -1003,11 +968,6 @@
     <desc lang="hr">GALTASARAY - ASTON VILLA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: LET THEM WEAR TOWELS</title>
-    <desc lang="hr">LET THEM WEAR TOWELS</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="ArenaSport8.hr.scraper">
     <title lang="hr">BOKS: DAVIS - ALBRIGHT</title>
     <desc lang="hr">DAVIS - ALBRIGHT</desc>
@@ -1153,11 +1113,6 @@
     <desc lang="hr">TOMMY</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261204190000 +0000" stop="20261204230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">FRANCUSKA 2.LIGA: MONTPELLIER - NANTES</title>
-    <desc lang="hr">MONTPELLIER - NANTES</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261204230000 +0000" stop="20261205163000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -1197,11 +1152,6 @@
     <title lang="hr">POLJSKA LIGA: PIAST - JAGIELLONIA</title>
     <desc lang="hr">PIAST - JAGIELLONIA</desc>
     <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261204230000 +0000" channel="ArenaSport10.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
   </programme>
   <programme start="20261204230000 +0000" stop="20261205163000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
@@ -1248,57 +1198,7 @@
     <desc lang="hr">SPARTAK - DUBAI</desc>
     <category lang="hr">Košarka</category>
   </programme>
-  <programme start="20261205045900 +0000" stop="20261205055900 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261205055900 +0000" stop="20261205100000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="La1.es.scraper">
-    <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Un viaje por lo más profundo del archivo para recorrer las mejores canciones de grupos y solistas nacionales e internacionales de la prodigiosa década de los 60.</desc>
-    <episode-num system="xmltv_ns">0.9.0/1</episode-num>
-    <episode-num system="onscreen">S01E10</episode-num>
-  </programme>
-  <programme start="20261205110000 +0000" stop="20261205120500 +0000" channel="La1.es.scraper">
-    <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Trepidante y caleidoscópico viaje por las canciones nacionales e internacionales que fueron número 1 en las listas de éxito de España. Los temas más apreciados por la prensa especializada y el público.</desc>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-  </programme>
-  <programme start="20261205120500 +0000" stop="20261205135500 +0000" channel="La1.es.scraper">
-    <title lang="es">D Corazón</title>
-    <desc lang="es">Anne Igartiburu y Jordi González hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.</desc>
-    <episode-num system="xmltv_ns">0.294.0/1</episode-num>
-    <episode-num system="onscreen">S01E295</episode-num>
-  </programme>
-  <programme start="20261205135500 +0000" stop="20261205144500 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1 Fin de Semana</title>
-    <desc lang="es">Informativo de Televisión Española de los fines de semana.Marc Sala y Lourdes Maldonado se encargan de presentar las últimas noticias de ámbito nacional e internacional surgidas durante el día. Mientras, Marcos López, introduce el bloque de deportes.</desc>
-  </programme>
-  <programme start="20261205144500 +0000" stop="20261205145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261205145000 +0000" stop="20261205145500 +0000" channel="La1.es.scraper">
-    <title lang="es">La suerte en tus manos</title>
-    <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
-  </programme>
-  <programme start="20261205145500 +0000" stop="20261205170000 +0000" channel="La1.es.scraper">
-    <title lang="es">The Holiday (Vacaciones)</title>
-    <desc lang="es">Tanto Amanda, la propietaria de una agencia de publicidad que vive en el sur de California, como Iris, la columnista de un periódico que vive en una encantadora casa en el campo inglés, acaban de vivir una misma situación: el engaño de sus respectivos novios. Con la llegada de la Navidad estas dos desconocidas deciden dejar atrás las complicaciones de su vida sentimental e indagan en un anuncio de Internet que ofrece un intercambio de casas. Es entonces cuando Amanda decide irse a la casa de campo de Iris y ésta a la casa de Amanda en la gran ciudad. Este cambio de aires temporal trae consigo algo totalmente inesperado para ambas: un nuevo romance. Además de dirigir y escribir el guion de "The Holiday (Vacaciones)", Nancy Meyers ("¿En qué piensan las mujeres?", "Cuando menos te los esperas") produce esta comedia romántica con Bruce Block y Suzanne Farwell para Columbia Pictures y Universal Pictures.</desc>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205184000 +0000" channel="La1.es.scraper">
-    <title lang="es">Los fantasmas de mis exnovias</title>
-    <desc lang="es">Connor Mead adora su libertad, la diversión y las mujeres, en ese orden. Paul, su hermano, es más bien un tipo romántico; de hecho, tiene planes de boda. Desafortunadamente, la noche antes del gran evento, Connor está a punto de dar al traste con la boda. Es entonces cuando recibe la visita del fantasma de su tío Wayne, legendario 'playboy' amante de las fiestas y de las mujeres, cuyas proezas han servido de ejemplo para Connor. El tío Wayne trae un mensaje urgente para su pupilo, un mensaje que le entrega a través de los fantasmas de todas las novias que Connor ha dejado plantadas, y que lo llevarán a través de una reveladora odisea por una larga cadena de relaciones fallidas. Juntos descubrirán lo que hizo que Connor se convirtiera en un mujeriego descarado y si puede tener una segunda oportunidad para encontrar y, esta vez, mantener al amor de su vida.</desc>
-  </programme>
-  <programme start="20261205184000 +0000" stop="20261205195500 +0000" channel="La1.es.scraper">
+  <programme start="20261205183700 +0000" stop="20261205195500 +0000" channel="La1.es.scraper">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
     <episode-num system="xmltv_ns">0.18.0/1</episode-num>
@@ -1325,10 +1225,6 @@
     <episode-num system="onscreen">S01E34</episode-num>
   </programme>
   <programme start="20261206012000 +0000" stop="20261206050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
@@ -1373,6 +1269,12 @@
   <programme start="20261206164000 +0000" stop="20261206182500 +0000" channel="La1.es.scraper">
     <title lang="es">Mamma Mia!</title>
     <desc lang="es">Sophie vive en un hotel de una isla griega junto a su madre, Donna, y está a punto de celebrar su boda. La joven nunca conoció a su padre y desea que sea él quien la lleve hasta el altar. Leyendo el antiguo diario de su madre, que siempre fue rebelde y poco convencional, descubre que hay tres candidatos. Adaptación cinematográfica del famoso musical basado en las canciones de ABBA. En Reino Unido se convirtió en una de las películas más taquilleras de todos los tiempos y fue un éxito en todo el mundo. El secreto: su espíritu optimista y su sentido del humor, que llega a todo tipo de audiencias. Dirigida por Phyllida Lloyd, "Mamma mia!" está protagonizada por Meryl Streep, Pierce Brosnan, Colin Firth, Stellan Skarsgård, Amanda Seyfried, Julie Walters, Dominic Cooper y Rachel McDowall. "Mamma mia!", que estuvo nominada al Globo de Oro a la mejor película musical o comedia y al BAFTA al mejor filme británico, tuvo una secuela ("Mamma Mia! Una y otra vez") diez años después.</desc>
+  </programme>
+  <programme start="20261206182500 +0000" stop="20261206195500 +0000" channel="La1.es.scraper">
+    <title lang="es">Cosas nuestras</title>
+    <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
+    <episode-num system="xmltv_ns">0.19.0/1</episode-num>
+    <episode-num system="onscreen">S01E20</episode-num>
   </programme>
   <programme start="20261206182500 +0000" stop="20261206195500 +0000" channel="La1.es.scraper">
     <title lang="es">Cosas nuestras</title>
