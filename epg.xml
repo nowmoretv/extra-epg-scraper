@@ -33,11 +33,6 @@
   <channel id="La1.es.scraper">
     <display-name>La 1</display-name>
   </channel>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">PREMIER LEAGUE: PREGLED KOLA</title>
-    <desc lang="hr">PREGLED KOLA</desc>
-    <category lang="hr">Studio</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208011500 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">NHL: NY ISLANDERS - COLORADO</title>
     <desc lang="hr">NY ISLANDERS - COLORADO</desc>
@@ -193,11 +188,6 @@
     <desc lang="hr">LIGA PRVAKA</desc>
     <category lang="hr">Studio</category>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">ARGENTINSKA LIGA: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261208000000 +0000" stop="20261208013000 +0000" channel="ArenaSport2.hr.scraper">
     <title lang="hr">EUROPSKO PRVENSTVO Ž: ČEŠKA - HRVATSKA</title>
     <desc lang="hr">ČEŠKA - HRVATSKA</desc>
@@ -337,11 +327,6 @@
     <title lang="hr">CHAMPIONSHIP: SOUTHAMPTON - BURNLEY</title>
     <desc lang="hr">SOUTHAMPTON - BURNLEY</desc>
     <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
-    <desc lang="hr">NEUSPJEH PRVAKA</desc>
-    <category lang="hr">Emisija</category>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">FRANCUSKA LIGA: MARSEILLE - NICE</title>
@@ -498,11 +483,6 @@
     <desc lang="hr">NEUSPJEH PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">RED BULL: LAST ASCENT</title>
-    <desc lang="hr">LAST ASCENT</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">ABA LIGA: CEDEVITA - CRVENA ZVEZDA</title>
     <desc lang="hr">CEDEVITA - CRVENA ZVEZDA</desc>
@@ -643,11 +623,6 @@
     <desc lang="hr">JADRAN - OLYMPIACOS</desc>
     <category lang="hr">Vaterpolo</category>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: BOTOSANI - U. CLUJ</title>
-    <desc lang="hr">BOTOSANI - U. CLUJ</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208130000 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -718,11 +693,6 @@
     <desc lang="hr">FARUL - FCSB</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: WISLA PLOCK - SLASK</title>
-    <desc lang="hr">WISLA PLOCK - SLASK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208140000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -786,11 +756,6 @@
   <programme start="20261209220000 +0000" stop="20261209230000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">POLJSKA LIGA: POGON - GORNIK Z</title>
     <desc lang="hr">POGON - GORNIK Z</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: REAL MADRID - PSV</title>
-    <desc lang="hr">REAL MADRID - PSV</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="ArenaSport7.hr.scraper">
@@ -948,11 +913,6 @@
     <desc lang="hr">BETIS - COMO</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: LET THEM WEAR TOWELS</title>
-    <desc lang="hr">LET THEM WEAR TOWELS</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="ArenaSport8.hr.scraper">
     <title lang="hr">WBC SUPER MIDDLEWEIGHT WORLD CHAMPIONSHIP: MBILI - SULECKI</title>
     <desc lang="hr">MBILI - SULECKI</desc>
@@ -1088,11 +1048,6 @@
     <desc lang="hr">SON OF KONGO</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208200000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -1117,11 +1072,6 @@
     <title lang="hr">CHAMPIONSHIP: SOUTHAMPTON - BURNLEY</title>
     <desc lang="hr">SOUTHAMPTON - BURNLEY</desc>
     <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207230000 +0000" channel="ArenaSport10.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208200000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
@@ -1148,71 +1098,17 @@
     <desc lang="hr">LASK - FENERBAHCE</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261207233000 +0000" stop="20261208005000 +0000" channel="La1.es.scraper">
-    <title lang="es">El escondite</title>
-    <desc lang="es">Grison abre la casa de ¿El Escondite¿ a los seis primeros famosos: la actriz Elena Furiase y su hermano el músico Guillermo Furiase, la presentadora Inés Hernand, el cómico Álvaro Casares, la actriz Ana Fernández y el baloncestista Jorge Garbajosa.</desc>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-  </programme>
-  <programme start="20261208005000 +0000" stop="20261208050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261208050000 +0000" stop="20261208065000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
-  </programme>
-  <programme start="20261208065000 +0000" stop="20261208093500 +0000" channel="La1.es.scraper">
-    <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
-  </programme>
-  <programme start="20261208093500 +0000" stop="20261208135500 +0000" channel="La1.es.scraper">
-    <title lang="es">Mañaneros 360</title>
-    <desc lang="es">Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.</desc>
-  </programme>
-  <programme start="20261208135500 +0000" stop="20261208145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1</title>
-    <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
-  </programme>
-  <programme start="20261208145000 +0000" stop="20261208145500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261208145500 +0000" stop="20261208164000 +0000" channel="La1.es.scraper">
-    <title lang="es">Ocean's 8</title>
-    <desc lang="es">Tras cinco años en la cárcel, Debbie Ocean consigue la libertad condicional con una sola idea en la mente: robar el Toussaint, un collar de diamantes valorado en 150 millones de dólares. En "Ocean's 8", quienes planean el robo del siglo son mujeres y el miembro de la familia Ocean que las lidera es Debbie, un cerebro de la estafa tan hábil como su hermano Danny. Sandra Bullock es Debbie Ocean en este recomienzo de la saga que Steven Soderberg como director y George Clooney como actor llevaron al cine en la década del 2000. Junto a Bullock, Cate Blanchett, Anne Hathaway, Mindy Kaling, Sarah Paulson, Akwafina, Helena Bonham Carter, Rihanna, Richard Armitage y James Corden. El plan de Debbie es conseguir que el carísimo collar Toussaint salga de las cámaras de Cartier, donde se guarda desde hace años, para que lo luzca en la gala del Museo Metropolitano de Nueva York la presentadora del evento. Allí será mucho más fácil robarlo... sobre todo para una especialista como ella.</desc>
-  </programme>
-  <programme start="20261208164000 +0000" stop="20261208182500 +0000" channel="La1.es.scraper">
-    <title lang="es">Miss Agente Especial 2: Armada y fabulosa</title>
-    <desc lang="es">Tras haber neutralizado una amenaza contra el concurso de belleza de Miss Estados Unidos y convertirse en una sensación mediática de la noche a la mañana, las cosas no le han ido muy bien a la agente del FBI Gracie Hart. Mientras se recupera de una relación sentimental rota, y frustrada al comprobar que su nueva fama está poniendo en peligro el trabajo secreto que tanto ama, Gracie permite de mala gana que su jefe, el agente McDonald, la convenza para servir al Departamento del único modo ahora posible: vestida y peinada como 'el rostro del FBI' para participar en el circuito de los programas de entrevistas. Cinco años después del rotundo éxito de taquilla que obtuvo la cinta "Miss agente especial", en la que Bullock lucía palmito e irradiaba simpatía rodeada de un elenco de veteranos como Candice Bergen o Michael Caine, la popular actriz y el guionista Marc Lawrence volvieron a unirse para sacar al mercado esta secuela.</desc>
-  </programme>
-  <programme start="20261208182500 +0000" stop="20261208195500 +0000" channel="La1.es.scraper">
-    <title lang="es">El novio de mi madre</title>
-    <desc lang="es">Rosie es una madre divorciada de 40 años que vive en Los Ángeles. Su vida no le está yendo exactamente como había planeado: "Adelante, chica", la serie de televisión que guioniza, tiene serios problemas; el sexista de su jefe, Marty, quiere reemplazarla por un 'reality' y su hija Izzie ha metido la quinta marcha y va a toda pastilla hacia la adolescencia. Michelle Pfeiffer, Paul Rudd y una jovencísima Saoirse Ronan protagonizan esta comedia romántica sobre una pareja marcada por la diferencia de edad. Inseguridades propias de la madurez, una amiga imaginaria muy sarcástica y mucho buen rollo en esta cinta escrita y dirigida por Amy Heckerling ("Clueless (fuera de onda)").</desc>
-  </programme>
-  <programme start="20261208195500 +0000" stop="20261208205000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 2</title>
-    <desc lang="es">Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.</desc>
-  </programme>
-  <programme start="20261208205000 +0000" stop="20261208205500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 2</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261208205500 +0000" stop="20261208221500 +0000" channel="La1.es.scraper">
-    <title lang="es">La revuelta</title>
-    <desc lang="es">David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.</desc>
-  </programme>
-  <programme start="20261208221500 +0000" stop="20261208232500 +0000" channel="La1.es.scraper">
+  <programme start="20261208221700 +0000" stop="20261208232500 +0000" channel="La1.es.scraper">
     <title lang="es">La cena de los idiotas</title>
-    <desc lang="es">Cada semana, cuatro invitados con maneras de entender la vida muy diferentes se sentarán para conversar, discrepar y pasarlo bien en la mesa de su anfitrión, Gonzalo Miró.</desc>
+    <desc lang="es">Mar Flores, María José Suárez, Mario Vaquerizo y Grison cenan con Gonzalo Miró para hablar de lo que la fama les ha dado y les ha quitado. Entre anécdotas personales, recuerdan sus comienzos y debaten sobre la presión del físico, los titulares, las redes sociales y el deseo de ser anónimos.</desc>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
   </programme>
   <programme start="20261208232500 +0000" stop="20261209004000 +0000" channel="La1.es.scraper">
     <title lang="es">La cena de los idiotas</title>
-    <desc lang="es">Cada semana, cuatro invitados con maneras de entender la vida muy diferentes se sentarán para conversar, discrepar y pasarlo bien en la mesa de su anfitrión, Gonzalo Miró.</desc>
-  </programme>
-  <programme start="20261208232500 +0000" stop="20261209004000 +0000" channel="La1.es.scraper">
-    <title lang="es">La cena de los idiotas</title>
-    <desc lang="es">Cada semana, cuatro invitados con maneras de entender la vida muy diferentes se sentarán para conversar, discrepar y pasarlo bien en la mesa de su anfitrión, Gonzalo Miró.</desc>
+    <desc lang="es">Gonzalo Miró cita a Mercedes Milá, Pedro Piqueras, Ramón García y Anne Igartiburu: 70 años de televisión entre recuerdos, humor, confesiones íntimas y y lo que hay detrás de una vida dedicada a la pequeña pantalla.</desc>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
   </programme>
   <programme start="20261209004000 +0000" stop="20261209050000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
@@ -1224,11 +1120,15 @@
   </programme>
   <programme start="20261209065000 +0000" stop="20261209093500 +0000" channel="La1.es.scraper">
     <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
+    <desc lang="es">Magazine matinal de la 1 presentado por Mónica López en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servició público para ayudar a los ciudadanos en su día a día.</desc>
+    <episode-num system="xmltv_ns">0.242.0/1</episode-num>
+    <episode-num system="onscreen">S01E243</episode-num>
   </programme>
   <programme start="20261209093500 +0000" stop="20261209135500 +0000" channel="La1.es.scraper">
     <title lang="es">Mañaneros 360</title>
-    <desc lang="es">Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.</desc>
+    <desc lang="es">Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.</desc>
+    <episode-num system="xmltv_ns">0.77.0/1</episode-num>
+    <episode-num system="onscreen">S01E78</episode-num>
   </programme>
   <programme start="20261209135500 +0000" stop="20261209143000 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario 1</title>
@@ -1248,15 +1148,21 @@
   </programme>
   <programme start="20261209145000 +0000" stop="20261209165000 +0000" channel="La1.es.scraper">
     <title lang="es">Directo al grano</title>
-    <desc lang="es">Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+    <desc lang="es">Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+    <episode-num system="xmltv_ns">0.242.0/1</episode-num>
+    <episode-num system="onscreen">S01E243</episode-num>
   </programme>
   <programme start="20261209165000 +0000" stop="20261209174000 +0000" channel="La1.es.scraper">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+    <episode-num system="xmltv_ns">0.119.0/1</episode-num>
+    <episode-num system="onscreen">S01E120</episode-num>
   </programme>
   <programme start="20261209174000 +0000" stop="20261209184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
     <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <episode-num system="xmltv_ns">0.964.0/1</episode-num>
+    <episode-num system="onscreen">S01E965</episode-num>
   </programme>
   <programme start="20261209184500 +0000" stop="20261209192500 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas</title>
@@ -1280,7 +1186,15 @@
   </programme>
   <programme start="20261209205500 +0000" stop="20261209221500 +0000" channel="La1.es.scraper">
     <title lang="es">La revuelta</title>
-    <desc lang="es">David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.</desc>
+    <desc lang="es">David Broncano y su equipo reciben a todo tipo de personalidades en este irreverente programa en el que el público es protagonista.</desc>
+    <episode-num system="xmltv_ns">0.367.0/1</episode-num>
+    <episode-num system="onscreen">S01E368</episode-num>
+  </programme>
+  <programme start="20261209221500 +0000" stop="20261209234500 +0000" channel="La1.es.scraper">
+    <title lang="es">Hitster: el juego de los grandes éxitos</title>
+    <desc lang="es">Hitster: el juego de los grandes éxitos, nuevo concurso musical con Dani Martínez. Música y humor se dan la mano en la adaptación del juego de mesa.</desc>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
   </programme>
   <programme start="20261209221500 +0000" stop="20261209234500 +0000" channel="La1.es.scraper">
     <title lang="es">Hitster: el juego de los grandes éxitos</title>
@@ -1293,5 +1207,19 @@
     <desc lang="es">Primera parte de un glamuroso viaje por los duetos más destacados de los programas musicales de TVE.</desc>
     <episode-num system="xmltv_ns">0.6.0/1</episode-num>
     <episode-num system="onscreen">S01E07</episode-num>
+  </programme>
+  <programme start="20261210004000 +0000" stop="20261210014000 +0000" channel="La1.es.scraper">
+    <title lang="es">Viaje al centro de la tele</title>
+    <desc lang="es">Primera parte de un embriagador viaje a través de los mejores duetos de la televisión.</desc>
+    <episode-num system="xmltv_ns">0.34.0/1</episode-num>
+    <episode-num system="onscreen">S01E35</episode-num>
+  </programme>
+  <programme start="20261210014000 +0000" stop="20261210050000 +0000" channel="La1.es.scraper">
+    <title lang="es">Noticias 24H</title>
+    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210065000 +0000" channel="La1.es.scraper">
+    <title lang="es">Telediario Matinal</title>
+    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
   </programme>
 </tv>
