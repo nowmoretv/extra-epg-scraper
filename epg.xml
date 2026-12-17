@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv date="20261216">
+<tv date="20261217">
   <channel id="ArenaSport1.hr.scraper">
     <display-name>Arena Sport 1</display-name>
   </channel>
@@ -33,91 +33,6 @@
   <channel id="La1.es.scraper">
     <display-name>La 1</display-name>
   </channel>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
-    <desc lang="hr">SAŽETAK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216040000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">NFL: GREEN BAY - BUFFALO</title>
-    <desc lang="hr">GREEN BAY - BUFFALO</desc>
-    <category lang="hr">Američki nogomet</category>
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: ASTON VILLA - PSG</title>
-    <desc lang="hr">ASTON VILLA - PSG</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216063000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">EMISIJA: SPORT BEZ GRANICA</title>
-    <desc lang="hr">SPORT BEZ GRANICA</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216063000 +0000" stop="20261216070000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">RED BULL: FOR REALS EP.8</title>
-    <desc lang="hr">FOR REALS EP.8</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
-  <programme start="20261216070000 +0000" stop="20261216083000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">ABA LIGA: CRVENA ZVEZDA - BORAC</title>
-    <desc lang="hr">CRVENA ZVEZDA - BORAC</desc>
-    <category lang="hr">Košarka</category>
-  </programme>
-  <programme start="20261216083000 +0000" stop="20261216100000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Rukomet</category>
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: LYON - MARSEILLE</title>
-    <desc lang="hr">LYON - MARSEILLE</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">PREMIER LEAGUE: MANCHESTER CITY - CHELSEA</title>
-    <desc lang="hr">MANCHESTER CITY - CHELSEA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">CHAMPIONSHIP: PREGLED KOLA</title>
-    <desc lang="hr">PREGLED KOLA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216143000 +0000" stop="20261216163000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: HRVATSKA - FRANCUSKA</title>
-    <desc lang="hr">HRVATSKA - FRANCUSKA</desc>
-    <category lang="hr">Rukomet</category>
-  </programme>
-  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: PREGLED KOLA</title>
-    <desc lang="hr">PREGLED KOLA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: NIZOZEMSKA - NJEMAČKA</title>
-    <desc lang="hr">NIZOZEMSKA - NJEMAČKA</desc>
-    <category lang="hr">Rukomet</category>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">EMISIJA: MI ŽIVIMO ZA KOŠARKU</title>
-    <desc lang="hr">MI ŽIVIMO ZA KOŠARKU</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">LIGUE 1: LIGUE 1 SHOW</title>
-    <desc lang="hr">LIGUE 1 SHOW</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">CARABAO: LIVERPOOL - BOURNEMOUTH</title>
-    <desc lang="hr">LIVERPOOL - BOURNEMOUTH</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: PARDUBICE - EISBAREN</title>
-    <desc lang="hr">PARDUBICE - EISBAREN</desc>
-    <category lang="hr">Hokej na ledu</category>
-  </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">LIGA PRVAKA: PARDUBICE - EISBAREN</title>
     <desc lang="hr">PARDUBICE - EISBAREN</desc>
@@ -213,80 +128,90 @@
     <desc lang="hr">KONFERENCIJSKA LIGA</desc>
     <category lang="hr">Studio</category>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216013000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: TBD</title>
-    <desc lang="hr">TBD</desc>
-    <category lang="hr">Rukomet</category>
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216030000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: MLADOST - NOVI BEOGRAD</title>
-    <desc lang="hr">MLADOST - NOVI BEOGRAD</desc>
-    <category lang="hr">Vaterpolo</category>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">SVJETSKO PRVENSTVO: FINALE</title>
-    <desc lang="hr">FINALE</desc>
-    <category lang="hr">Hokej na ledu</category>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216060000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">TALIJANSKA LIGA: PREGLED KOLA</title>
-    <desc lang="hr">PREGLED KOLA</desc>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">NOGOMET: KONFERENCIJSKA LIGA</title>
+    <desc lang="hr">KONFERENCIJSKA LIGA</desc>
     <category lang="hr">Studio</category>
   </programme>
-  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">PREMIER LEAGUE: HULL - TOTTENHAM</title>
-    <desc lang="hr">HULL - TOTTENHAM</desc>
+  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">EUROPA LIGA: RENNES - DINAMO</title>
+    <desc lang="hr">RENNES - DINAMO</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">DIJAMANTNA LIGA: BRUSSELS DAN 2</title>
-    <desc lang="hr">BRUSSELS DAN 2</desc>
-    <category lang="hr">Atletika</category>
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">TALIJANSKA LIGA: INTER - TORINO</title>
-    <desc lang="hr">INTER - TORINO</desc>
+  <programme start="20261218000000 +0000" stop="20261218011500 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
+    <desc lang="hr">SAŽETAK</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216120000 +0000" stop="20261216150000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">NFL: SEATTLE - DALLAS</title>
-    <desc lang="hr">SEATTLE - DALLAS</desc>
+  <programme start="20261218011500 +0000" stop="20261218040000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">NFL: LA CHARGERS - SAN FRANCISCO</title>
+    <desc lang="hr">LA CHARGERS - SAN FRANCISCO</desc>
     <category lang="hr">Američki nogomet</category>
   </programme>
-  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">COPPA ITALIA: BOLOGNA - PALERMO</title>
-    <desc lang="hr">BOLOGNA - PALERMO</desc>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: BAYERN - SLAVIA PRAG</title>
+    <desc lang="hr">BAYERN - SLAVIA PRAG</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">RED BULL: THE CLIP SHOW</title>
-    <desc lang="hr">THE CLIP SHOW</desc>
+  <programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">EMISIJA: ONE ŽIVE ZA SPORT</title>
+    <desc lang="hr">ONE ŽIVE ZA SPORT</desc>
+    <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218063000 +0000" stop="20261218070000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">RED BULL: FOR REALS EP. 10</title>
+    <desc lang="hr">FOR REALS EP. 10</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261216173000 +0000" stop="20261216190000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: JADRAN HN - HANNOVER</title>
-    <desc lang="hr">JADRAN HN - HANNOVER</desc>
-    <category lang="hr">Vaterpolo</category>
+  <programme start="20261218070000 +0000" stop="20261218083000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">ABA LIGA: PARTIZAN - SPARTAK</title>
+    <desc lang="hr">PARTIZAN - SPARTAK</desc>
+    <category lang="hr">Košarka</category>
   </programme>
-  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">RED BULL: BEYOND THE ROX EP. 3</title>
-    <desc lang="hr">BEYOND THE ROX EP. 3</desc>
-    <category lang="hr">Dokumentarni film</category>
+  <programme start="20261218083000 +0000" stop="20261218100000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: HRVATSKA - POLJSKA</title>
+    <desc lang="hr">HRVATSKA - POLJSKA</desc>
+    <category lang="hr">Rukomet</category>
   </programme>
-  <programme start="20261216193000 +0000" stop="20261216210000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: MLADOST - BARCELONETA</title>
-    <desc lang="hr">MLADOST - BARCELONETA</desc>
-    <category lang="hr">Vaterpolo</category>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">FRANCUSKA LIGA: LORIENT - LILLE</title>
+    <desc lang="hr">LORIENT - LILLE</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="ArenaSport2.hr.scraper">
+  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">PREMIER LEAGUE: CRYSTAL PALACE - MANCHESTER UNITED</title>
+    <desc lang="hr">CRYSTAL PALACE - MANCHESTER UNITED</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">PREMIER LEAGUE: PREGLED KOLA</title>
     <desc lang="hr">PREGLED KOLA</desc>
     <category lang="hr">Studio</category>
   </programme>
-  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">CARABAO: CRYSTAL PALACE - SUNDERLAND</title>
-    <desc lang="hr">CRYSTAL PALACE - SUNDERLAND</desc>
+  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">RUMUNJSKA LIGA: SEPSI - CSIKSZEREDA</title>
+    <desc lang="hr">SEPSI - CSIKSZEREDA</desc>
     <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">ABA LIGA: BORAC - CIBONA</title>
+    <desc lang="hr">BORAC - CIBONA</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218194500 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">RED BULL: BEYOND THE ROX EP. 5</title>
+    <desc lang="hr">BEYOND THE ROX EP. 5</desc>
+    <category lang="hr">Dokumentarni film</category>
+  </programme>
+  <programme start="20261218194500 +0000" stop="20261218220000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: LECCE - INTER</title>
+    <desc lang="hr">LECCE - INTER</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport1.hr.scraper">
+    <title lang="hr">STUDIO: SIDELINE</title>
+    <desc lang="hr">SIDELINE</desc>
+    <category lang="hr">NFL</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="ArenaSport2.hr.scraper">
     <title lang="hr">CARABAO: CRYSTAL PALACE - SUNDERLAND</title>
@@ -358,80 +283,80 @@
     <desc lang="hr">LIVERPOOL - BOURNEMOUTH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216010000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: PSG - PARIS FC</title>
-    <desc lang="hr">PSG - PARIS FC</desc>
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">CARABAO: LIVERPOOL - BOURNEMOUTH</title>
+    <desc lang="hr">LIVERPOOL - BOURNEMOUTH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: PREGLED KOLA</title>
+  <programme start="20261218000000 +0000" stop="20261218013000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: TBD</title>
+    <desc lang="hr">TBD</desc>
+    <category lang="hr">Rukomet</category>
+  </programme>
+  <programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: JADRAN HN - HANNOVER</title>
+    <desc lang="hr">JADRAN HN - HANNOVER</desc>
+    <category lang="hr">Vaterpolo</category>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218050000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">SVJETSKO PRVENSTVO: ŠVICARSKA - AUSTRIJA</title>
+    <desc lang="hr">ŠVICARSKA - AUSTRIJA</desc>
+    <category lang="hr">Hokej na ledu</category>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">CHAMPIONSHIP: PREGLED KOLA</title>
     <desc lang="hr">PREGLED KOLA</desc>
+    <category lang="hr">Studio</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">PREMIER LEAGUE: LIVERPOOL - LEEDS</title>
+    <desc lang="hr">LIVERPOOL - LEEDS</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: UTAKMICA ZA 3. MJESTO</title>
-    <desc lang="hr">UTAKMICA ZA 3. MJESTO</desc>
-    <category lang="hr">Odbojka</category>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">DIJAMANTNA LIGA: MONACO</title>
+    <desc lang="hr">MONACO</desc>
+    <category lang="hr">Atletika</category>
   </programme>
-  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">KVALIFIKACIJE ZA SP: SLOVENIJA - FINSKA</title>
-    <desc lang="hr">SLOVENIJA - FINSKA</desc>
-    <category lang="hr">Košarka</category>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216080000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">TALIJANSKA LIGA: JUVENTUS - MONZA</title>
-    <desc lang="hr">JUVENTUS - MONZA</desc>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: COMO - BOLOGNA</title>
+    <desc lang="hr">COMO - BOLOGNA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261216083000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: ARENA SPECIJAL</title>
-    <desc lang="hr">ARENA SPECIJAL</desc>
-    <category lang="hr">Emisija</category>
+  <programme start="20261218120000 +0000" stop="20261218150000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">NFL: SEATTLE - DALLAS</title>
+    <desc lang="hr">SEATTLE - DALLAS</desc>
+    <category lang="hr">Američki nogomet</category>
   </programme>
-  <programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">RED BULL: DRIFTBROTHERS EP. 3</title>
-    <desc lang="hr">DRIFTBROTHERS EP. 3</desc>
+  <programme start="20261218150000 +0000" stop="20261218164500 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">ARGENTINSKA LIGA: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218164500 +0000" stop="20261218184500 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: POLUFINALE 1</title>
+    <desc lang="hr">POLUFINALE 1</desc>
+    <category lang="hr">Rukomet</category>
+  </programme>
+  <programme start="20261218184500 +0000" stop="20261218193000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">RED BULL: LIFE ON THE LINE</title>
+    <desc lang="hr">LIFE ON THE LINE</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">PREMIER LEAGUE: ARSENAL - BOURNEMOUTH</title>
-    <desc lang="hr">ARSENAL - BOURNEMOUTH</desc>
-    <category lang="hr">Nogomet</category>
+  <programme start="20261218193000 +0000" stop="20261218213000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: POLUFINALE 2</title>
+    <desc lang="hr">POLUFINALE 2</desc>
+    <category lang="hr">Rukomet</category>
   </programme>
-  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">MLB: WORLD SERIES G3</title>
-    <desc lang="hr">WORLD SERIES G3</desc>
-    <category lang="hr">Baseball</category>
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">ABA LIGA: ZADAR - VIENNA</title>
-    <desc lang="hr">ZADAR - VIENNA</desc>
-    <category lang="hr">Košarka</category>
-  </programme>
-  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: LEGIA - POGON</title>
-    <desc lang="hr">LEGIA - POGON</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">CHAMPIONSHIP: BOLTON - WREXHAM</title>
-    <desc lang="hr">BOLTON - WREXHAM</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">RED BULL: FACTION SKIS</title>
-    <desc lang="hr">FACTION SKIS</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">COPPA ITALIA: NAPOLI - FIORENTINA</title>
-    <desc lang="hr">NAPOLI - FIORENTINA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
-    <desc lang="hr">NEUSPJEH PRVAKA</desc>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">SERIE A: INSIDE SERIE A</title>
+    <desc lang="hr">INSIDE SERIE A</desc>
     <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218233000 +0000" channel="ArenaSport2.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: FROSINONE - LAZIO</title>
+    <desc lang="hr">FROSINONE - LAZIO</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
@@ -513,80 +438,90 @@
     <desc lang="hr">NEUSPJEH PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216010000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">ABA LIGA: PARTIZAN - SPARTAK</title>
-    <desc lang="hr">PARTIZAN - SPARTAK</desc>
-    <category lang="hr">Košarka</category>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216030000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">COPPA ITALIA: INTER - GENOA</title>
-    <desc lang="hr">INTER - GENOA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: CSIKSZEREDA - FARUL</title>
-    <desc lang="hr">CSIKSZEREDA - FARUL</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216070000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: WIECZYSTA - RADOMIAK</title>
-    <desc lang="hr">WIECZYSTA - RADOMIAK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216070000 +0000" stop="20261216080000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: MNR: ARG/BRA</title>
-    <desc lang="hr">MNR: ARG/BRA</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: 1/2 FINALE</title>
-    <desc lang="hr">1/2 FINALE</desc>
-    <category lang="hr">Odbojka</category>
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: LASK - FENERBAHCE</title>
-    <desc lang="hr">LASK - FENERBAHCE</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: AUXERRE - TOULOUSE</title>
-    <desc lang="hr">AUXERRE - TOULOUSE</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">CHAMPIONSHIP: CHARLTON - SWANSEA</title>
-    <desc lang="hr">CHARLTON - SWANSEA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">KVALIFIKACIJE ZA SP: HRVATSKA - NIZOZEMSKA</title>
-    <desc lang="hr">HRVATSKA - NIZOZEMSKA</desc>
-    <category lang="hr">Košarka</category>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">RED BULL: PROJECT ACHERON EP. 3</title>
-    <desc lang="hr">PROJECT ACHERON EP. 3</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">EMISIJA: ZVIŽDALJKA</title>
-    <desc lang="hr">ZVIŽDALJKA</desc>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
+    <desc lang="hr">NEUSPJEH PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261216193000 +0000" stop="20261216213000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">EUROPSKO PRVENSTVO Ž: POLJSKA - ŠVEDSKA</title>
-    <desc lang="hr">POLJSKA - ŠVEDSKA</desc>
-    <category lang="hr">Rukomet</category>
+  <programme start="20261217230000 +0000" stop="20261218010000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">FRANCUSKA LIGA: LYON - MARSEILLE</title>
+    <desc lang="hr">LYON - MARSEILLE</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="ArenaSport4.hr.scraper">
+  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: PREGLED KOLA</title>
+    <desc lang="hr">PREGLED KOLA</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: 1/2 FINALA</title>
+    <desc lang="hr">1/2 FINALA</desc>
+    <category lang="hr">Odbojka</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">KVALIFIKACIJE ZA SP: MAĐARSKA - SLOVENIJA</title>
+    <desc lang="hr">MAĐARSKA - SLOVENIJA</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: LAZIO - ROMA</title>
+    <desc lang="hr">LAZIO - ROMA</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">EMISIJA: MI ŽIVIMO ZA KOŠARKU</title>
+    <desc lang="hr">MI ŽIVIMO ZA KOŠARKU</desc>
+    <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">RED BULL: DRIFTBROTHERS EP. 3</title>
+    <desc lang="hr">DRIFTBROTHERS EP. 3</desc>
+    <category lang="hr">Dokumentarni film</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">PREMIER LEAGUE: MANCHESTER CITY - CHELSEA</title>
+    <desc lang="hr">MANCHESTER CITY - CHELSEA</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">MLB: WORLD SERIES G5</title>
+    <desc lang="hr">WORLD SERIES G5</desc>
+    <category lang="hr">Baseball</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218150000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">ABA LIGA: CIBONA - BUDUĆNOST</title>
+    <desc lang="hr">CIBONA - BUDUĆNOST</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">POLJSKA LIGA: MOTOR - WIDZEW</title>
+    <desc lang="hr">MOTOR - WIDZEW</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">EMISIJA: SPORT BEZ GRANICA</title>
     <desc lang="hr">SPORT BEZ GRANICA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: MLADOST - BARCELONETA</title>
-    <desc lang="hr">MLADOST - BARCELONETA</desc>
-    <category lang="hr">Vaterpolo</category>
+  <programme start="20261218173000 +0000" stop="20261218193000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">TALIJANSKA LIGA: FROSINONE - LAZIO</title>
+    <desc lang="hr">FROSINONE - LAZIO</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">EMISIJA: PL STORIES</title>
+    <desc lang="hr">PL STORIES</desc>
+    <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">CHAMPIONSHIP: WBA - SHEFFIELD UTD.</title>
+    <desc lang="hr">WBA - SHEFFIELD UTD.</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport3.hr.scraper">
+    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
+    <desc lang="hr">NEUSPJEH PRVAKA</desc>
+    <category lang="hr">Emisija</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">LIGA PRVAKA: MLADOST - BARCELONETA</title>
@@ -658,40 +593,80 @@
     <desc lang="hr">PRO RECCO - RADNIČKI</desc>
     <category lang="hr">Vaterpolo</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216140000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: PRO RECCO - RADNIČKI</title>
+    <desc lang="hr">PRO RECCO - RADNIČKI</desc>
+    <category lang="hr">Vaterpolo</category>
   </programme>
-  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">NHL: CAROLINA - BOSTON</title>
-    <desc lang="hr">CAROLINA - BOSTON</desc>
-    <category lang="hr">Hokej na ledu</category>
+  <programme start="20261217230000 +0000" stop="20261218010000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">ABA LIGA: ZADAR - VIENNA</title>
+    <desc lang="hr">ZADAR - VIENNA</desc>
+    <category lang="hr">Košarka</category>
   </programme>
-  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">DIJAMANTNA LIGA: MONACO</title>
-    <desc lang="hr">MONACO</desc>
-    <category lang="hr">Atletika</category>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216193000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">COPA SUDAMERICANA: FINALE</title>
-    <desc lang="hr">FINALE</desc>
+  <programme start="20261218010000 +0000" stop="20261218030000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">COPPA ITALIA: NAPOLI - FIORENTINA</title>
+    <desc lang="hr">NAPOLI - FIORENTINA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216193000 +0000" stop="20261216210000 +0000" channel="ArenaSport5.hr.scraper">
+  <programme start="20261218030000 +0000" stop="20261218050000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">RUMUNJSKA LIGA: U. CLUJ - CFR CLUJ</title>
+    <desc lang="hr">U. CLUJ - CFR CLUJ</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218070000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">POLJSKA LIGA: JAGIELLONIA - POGON</title>
+    <desc lang="hr">JAGIELLONIA - POGON</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">DOKUMENTARNI FILM: MNR: ČEŠ/SLO</title>
+    <desc lang="hr">MNR: ČEŠ/SLO</desc>
+    <category lang="hr">Dokumentarni film</category>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Odbojka</category>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: LIVERPOOL - PORTO</title>
+    <desc lang="hr">LIVERPOOL - PORTO</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">FRANCUSKA LIGA: NICE - LENS</title>
+    <desc lang="hr">NICE - LENS</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">CHAMPIONSHIP: STOKE - WBA</title>
+    <desc lang="hr">STOKE - WBA</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">KVALIFIKACIJE ZA SP: ISLAND - BIH</title>
+    <desc lang="hr">ISLAND - BIH</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">RED BULL: ONEKOTAN - THE LOST ISLAND</title>
+    <desc lang="hr">ONEKOTAN - THE LOST ISLAND</desc>
+    <category lang="hr">Dokumentarni film</category>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">ABA LIGA: BOSNA - SPARTAK</title>
+    <desc lang="hr">BOSNA - SPARTAK</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="ArenaSport4.hr.scraper">
+    <title lang="hr">PREMIER LEAGUE: PREGLED KOLA</title>
+    <desc lang="hr">PREGLED KOLA</desc>
+    <category lang="hr">Studio</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">LIGA PRVAKA: JADRAN ST - NOVI BEOGRAD</title>
     <desc lang="hr">JADRAN ST - NOVI BEOGRAD</desc>
     <category lang="hr">Vaterpolo</category>
-  </programme>
-  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">CHAMPIONSHIP: PREGLED KOLA</title>
-    <desc lang="hr">PREGLED KOLA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: CORVINUL - BOTOSANI</title>
-    <desc lang="hr">CORVINUL - BOTOSANI</desc>
-    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">RUMUNJSKA LIGA: CORVINUL - BOTOSANI</title>
@@ -728,39 +703,39 @@
     <desc lang="hr">U. CLUJ - CFR CLUJ</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216140000 +0000" channel="ArenaSport6.hr.scraper">
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">RUMUNJSKA LIGA: U. CLUJ - CFR CLUJ</title>
+    <desc lang="hr">U. CLUJ - CFR CLUJ</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218140000 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">FRANCUSKA LIGA: ANGERS - STRASBOURG</title>
-    <desc lang="hr">ANGERS - STRASBOURG</desc>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">NHL: NY ISLANDERS - COLORADO</title>
+    <desc lang="hr">NY ISLANDERS - COLORADO</desc>
+    <category lang="hr">Hokej na ledu</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">DIJAMANTNA LIGA: DOHA</title>
+    <desc lang="hr">DOHA</desc>
+    <category lang="hr">Atletika</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218210000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">NHL: OTTAWA - CHICAGO</title>
+    <desc lang="hr">OTTAWA - CHICAGO</desc>
+    <category lang="hr">Hokej na ledu</category>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">CHAMPIONSHIP: PREGLED KOLA</title>
+    <desc lang="hr">PREGLED KOLA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">PREMIER LEAGUE: SUNDERLAND - NOTTINGHAM</title>
-    <desc lang="hr">SUNDERLAND - NOTTINGHAM</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216193000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">TALIJANSKA LIGA: CAGLIARI - VENEZIA</title>
-    <desc lang="hr">CAGLIARI - VENEZIA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216193000 +0000" stop="20261216213000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">CARABAO: CRYSTAL PALACE - SUNDERLAND</title>
-    <desc lang="hr">CRYSTAL PALACE - SUNDERLAND</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">EMISIJA: PL STORIES</title>
-    <desc lang="hr">PL STORIES</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: JAGIELLONIA - POGON</title>
-    <desc lang="hr">JAGIELLONIA - POGON</desc>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport5.hr.scraper">
+    <title lang="hr">RUMUNJSKA LIGA: ARGES - U. CRAIOVA</title>
+    <desc lang="hr">ARGES - U. CRAIOVA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport6.hr.scraper">
@@ -798,79 +773,39 @@
     <desc lang="hr">WISLA PLOCK - LECH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216000000 +0000" stop="20261216020000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EUROPA LIGA: BOURNEMOUTH - PLZEN</title>
-    <desc lang="hr">BOURNEMOUTH - PLZEN</desc>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">POLJSKA LIGA: WISLA PLOCK - LECH</title>
+    <desc lang="hr">WISLA PLOCK - LECH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216020000 +0000" stop="20261216040000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: BETIS - COMO</title>
-    <desc lang="hr">BETIS - COMO</desc>
+  <programme start="20261217230000 +0000" stop="20261218140000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
+    <desc lang="hr">NAJAVA PROGRAMA</desc>
+    <category lang="hr">Najava programa</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">FRANCUSKA LIGA: PSG - PARIS FC</title>
+    <desc lang="hr">PSG - PARIS FC</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">KONFERENCIJSKA LIGA: IBERIA - CRVENA ZVEZDA</title>
-    <desc lang="hr">IBERIA - CRVENA ZVEZDA</desc>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">PREMIER LEAGUE: ARSENAL - BOURNEMOUTH</title>
+    <desc lang="hr">ARSENAL - BOURNEMOUTH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
-    <desc lang="hr">SAŽETAK</desc>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">RUMUNJSKA LIGA: CFR CLUJ - CORVINUL</title>
+    <desc lang="hr">CFR CLUJ - CORVINUL</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216070000 +0000" stop="20261216090000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EUROPA LIGA: MILAN - SUNDERLAND</title>
-    <desc lang="hr">MILAN - SUNDERLAND</desc>
-    <category lang="hr">Nogomet</category>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">SVJETSKO PRVENSTVO Ž: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Košarka</category>
   </programme>
-  <programme start="20261216090000 +0000" stop="20261216093000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EMISIJA: MAGAZIN LIGE PRVAKA</title>
-    <desc lang="hr">MAGAZIN LIGE PRVAKA</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EMISIJA: GREATEST CLUB</title>
-    <desc lang="hr">GREATEST CLUB</desc>
-    <category lang="hr">Emisija</category>
-  </programme>
-  <programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EUROPA LIGA: SAŽETAK</title>
-    <desc lang="hr">SAŽETAK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EUROPA LIGA: CELJE - OLYMPIACOS</title>
-    <desc lang="hr">CELJE - OLYMPIACOS</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
-    <desc lang="hr">SAŽETAK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">KONFERENCIJSKA LIGA: KAIRAT - U. CRAIOVA</title>
-    <desc lang="hr">KAIRAT - U. CRAIOVA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: AEK - GALATASARAY</title>
-    <desc lang="hr">AEK - GALATASARAY</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">EUROPA LIGA: SAŽETAK</title>
-    <desc lang="hr">SAŽETAK</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">COPA DEL REY: AROSA - ATLETICO MADRID</title>
-    <desc lang="hr">AROSA - ATLETICO MADRID</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: ARSENAL - REAL MADRID</title>
-    <desc lang="hr">ARSENAL - REAL MADRID</desc>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport6.hr.scraper">
+    <title lang="hr">POLJSKA LIGA: CRACOVIA - LECH</title>
+    <desc lang="hr">CRACOVIA - LECH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="ArenaSport7.hr.scraper">
@@ -953,70 +888,85 @@
     <desc lang="hr">BORUSSIA DORTMUND - INTER</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216013000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">WBC WELTERWEIGHT WORLD CHAMPIONSHIP: PACQUIAO - BARRIOS</title>
-    <desc lang="hr">PACQUIAO - BARRIOS</desc>
-    <category lang="hr">Boks</category>
-  </programme>
-  <programme start="20261216013000 +0000" stop="20261216030000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">MLB: NY YANKEES - TAMPA BAY</title>
-    <desc lang="hr">NY YANKEES - TAMPA BAY</desc>
-    <category lang="hr">Baseball</category>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216050000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DIJAMANTNA LIGA: XIAMEN</title>
-    <desc lang="hr">XIAMEN</desc>
-    <category lang="hr">Atletika</category>
-  </programme>
-  <programme start="20261216050000 +0000" stop="20261216080000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">NFL: GREEN BAY - BUFFALO</title>
-    <desc lang="hr">GREEN BAY - BUFFALO</desc>
-    <category lang="hr">Američki nogomet</category>
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">COPA SUDAMERICANA: FINALE</title>
-    <desc lang="hr">FINALE</desc>
+  <programme start="20261217220000 +0000" stop="20261218000000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: BORUSSIA DORTMUND - INTER</title>
+    <desc lang="hr">BORUSSIA DORTMUND - INTER</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216100000 +0000" stop="20261216103000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">EMISIJA: ARENA SPECIJAL</title>
-    <desc lang="hr">ARENA SPECIJAL</desc>
+  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EUROPA LIGA: BENFICA - OFI</title>
+    <desc lang="hr">BENFICA - OFI</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: VIKING - FEYENOORD</title>
+    <desc lang="hr">VIKING - FEYENOORD</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">KONFERENCIJSKA LIGA: BRIGHTON - MONACO</title>
+    <desc lang="hr">BRIGHTON - MONACO</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
+    <desc lang="hr">SAŽETAK</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218090000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EUROPA LIGA: BOURNEMOUTH - PLZEN</title>
+    <desc lang="hr">BOURNEMOUTH - PLZEN</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EMISIJA: MAGAZIN LIGE PRVAKA</title>
+    <desc lang="hr">MAGAZIN LIGE PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261216103000 +0000" stop="20261216110000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">EMISIJA: SPORT BEZ GRANICA</title>
-    <desc lang="hr">SPORT BEZ GRANICA</desc>
+  <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EMISIJA: GREATEST CLUB</title>
+    <desc lang="hr">GREATEST CLUB</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">NHL: OTTAWA - BUFFALO</title>
-    <desc lang="hr">OTTAWA - BUFFALO</desc>
-    <category lang="hr">Hokej na ledu</category>
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">MLB: WORLD SERIES G3</title>
-    <desc lang="hr">WORLD SERIES G3</desc>
-    <category lang="hr">Baseball</category>
-  </programme>
-  <programme start="20261216150000 +0000" stop="20261216180000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">NFL: JACKSONVILLE - PITTSBURGH</title>
-    <desc lang="hr">JACKSONVILLE - PITTSBURGH</desc>
-    <category lang="hr">Američki nogomet</category>
-  </programme>
-  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">COPA DEL REY: GIRONA - ALAVES</title>
-    <desc lang="hr">GIRONA - ALAVES</desc>
+  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EUROPA LIGA: SAŽETAK</title>
+    <desc lang="hr">SAŽETAK</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">COPA LIBERTADORES: ESTUDIANTES - FLAMENGO</title>
-    <desc lang="hr">ESTUDIANTES - FLAMENGO</desc>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EUROPA LIGA: RENNES - DINAMO</title>
+    <desc lang="hr">RENNES - DINAMO</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: KENNY</title>
-    <desc lang="hr">KENNY</desc>
-    <category lang="hr">Dokumentarni film</category>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
+    <desc lang="hr">SAŽETAK</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">KONFERENCIJSKA LIGA: IBERIA - CRVENA ZVEZDA</title>
+    <desc lang="hr">IBERIA - CRVENA ZVEZDA</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: ASTON VILLA - PSG</title>
+    <desc lang="hr">ASTON VILLA - PSG</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">EUROPA LIGA: HAPOEL BS - JUVENTUS</title>
+    <desc lang="hr">HAPOEL BS - JUVENTUS</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">KONFERENCIJSKA LIGA: HEARTS - BORAC</title>
+    <desc lang="hr">HEARTS - BORAC</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="ArenaSport7.hr.scraper">
+    <title lang="hr">LIGA PRVAKA: LASK - FENERBAHCE</title>
+    <desc lang="hr">LASK - FENERBAHCE</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ArenaSport8.hr.scraper">
     <title lang="hr">DOKUMENTARNI FILM: KENNY</title>
@@ -1088,15 +1038,75 @@
     <desc lang="hr">DIPLOMAT</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216193000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
+  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">DOKUMENTARNI FILM: DIPLOMAT</title>
+    <desc lang="hr">DIPLOMAT</desc>
+    <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261216193000 +0000" stop="20261216230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: PRO RECCO - RADNIČKI</title>
-    <desc lang="hr">PRO RECCO - RADNIČKI</desc>
-    <category lang="hr">Vaterpolo</category>
+  <programme start="20261217230000 +0000" stop="20261218010000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">IBO SUPER FLYWEIGHT WORLD CHAMPIONSHIP: MALAJIKA - MAMA</title>
+    <desc lang="hr">MALAJIKA - MAMA</desc>
+    <category lang="hr">Boks</category>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218030000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">MLB: NY YANKEES - NY METS</title>
+    <desc lang="hr">NY YANKEES - NY METS</desc>
+    <category lang="hr">Baseball</category>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218050000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">DIJAMANTNA LIGA: BRUSSELS DAN 1</title>
+    <desc lang="hr">BRUSSELS DAN 1</desc>
+    <category lang="hr">Atletika</category>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218080000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">NFL: NEW ENGLAND - MINNESOTA</title>
+    <desc lang="hr">NEW ENGLAND - MINNESOTA</desc>
+    <category lang="hr">Američki nogomet</category>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">COPA SUDAMERICANA: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218103000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">EMISIJA: ARENA SPECIJAL</title>
+    <desc lang="hr">ARENA SPECIJAL</desc>
+    <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218103000 +0000" stop="20261218110000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">EMISIJA: SPORT BEZ GRANICA</title>
+    <desc lang="hr">SPORT BEZ GRANICA</desc>
+    <category lang="hr">Emisija</category>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">NHL: OTTAWA - BUFFALO</title>
+    <desc lang="hr">OTTAWA - BUFFALO</desc>
+    <category lang="hr">Hokej na ledu</category>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218150000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">MLB: WORLD SERIES G5</title>
+    <desc lang="hr">WORLD SERIES G5</desc>
+    <category lang="hr">Baseball</category>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218180000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">NFL: JACKSONVILLE - PITTSBURGH</title>
+    <desc lang="hr">JACKSONVILLE - PITTSBURGH</desc>
+    <category lang="hr">Američki nogomet</category>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">KVALIFIKACIJE ZA SP: SRBIJA - ITALIJA</title>
+    <desc lang="hr">SRBIJA - ITALIJA</desc>
+    <category lang="hr">Košarka</category>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">COPA LIBERTADORES: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ArenaSport8.hr.scraper">
+    <title lang="hr">DOKUMENTARNI FILM: LET THEM WEAR TOWELS</title>
+    <desc lang="hr">LET THEM WEAR TOWELS</desc>
+    <category lang="hr">Dokumentarni film</category>
   </programme>
   <programme start="20261216193000 +0000" stop="20261216230000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">LIGA PRVAKA: PRO RECCO - RADNIČKI</title>
@@ -1118,15 +1128,15 @@
     <desc lang="hr">REAL AVILA - REAL MADRID</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261215230000 +0000" stop="20261216190000 +0000" channel="ArenaSport10.hr.scraper">
+  <programme start="20261217200000 +0000" stop="20261217230000 +0000" channel="ArenaSport9.hr.scraper">
+    <title lang="hr">COPA DEL REY: REAL AVILA - REAL MADRID</title>
+    <desc lang="hr">REAL AVILA - REAL MADRID</desc>
+    <category lang="hr">Nogomet</category>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218230000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216230000 +0000" channel="ArenaSport10.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: JAGIELLONIA - POGON</title>
-    <desc lang="hr">JAGIELLONIA - POGON</desc>
-    <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261216190000 +0000" stop="20261216230000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">POLJSKA LIGA: JAGIELLONIA - POGON</title>
@@ -1143,43 +1153,21 @@
     <desc lang="hr">LUGANO - ST TRUIDEN</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216193500 +0000" stop="20261216195800 +0000" channel="La1.es.scraper">
-    <title lang="es">Aquí la Tierra</title>
-    <desc lang="es">Magacine de naturaleza e información meteorológica.</desc>
-    <episode-num system="xmltv_ns">0.906.0/1</episode-num>
-    <episode-num system="onscreen">S01E907</episode-num>
+  <programme start="20261217200000 +0000" stop="20261217230000 +0000" channel="ArenaSport10.hr.scraper">
+    <title lang="hr">KONFERENCIJSKA LIGA: LUGANO - ST TRUIDEN</title>
+    <desc lang="hr">LUGANO - ST TRUIDEN</desc>
+    <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261216195800 +0000" stop="20261216205000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 2</title>
-    <desc lang="es">Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.</desc>
+  <programme start="20261217230000 +0000" stop="20261218230000 +0000" channel="ArenaSport10.hr.scraper">
+    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
+    <desc lang="hr">NAJAVA PROGRAMA</desc>
+    <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261216205000 +0000" stop="20261216205500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 2</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261216205500 +0000" stop="20261216221500 +0000" channel="La1.es.scraper">
-    <title lang="es">La revuelta</title>
-    <desc lang="es">Artistas, deportistas, científicos y todo tipo de personalidades se sumergen en las conversaciones más impredecibles con el presentador, David Broncano, siempre acompañado por su banda: Ricardo Castella, veterano de la comedia española, y el campeón de beatbox Grison, una mina antipersona de chistes.</desc>
-    <episode-num system="xmltv_ns">0.372.0/1</episode-num>
-    <episode-num system="onscreen">S01E373</episode-num>
-  </programme>
-  <programme start="20261216221500 +0000" stop="20261216234000 +0000" channel="La1.es.scraper">
-    <title lang="es">Hitster: el juego de los grandes éxitos</title>
-    <desc lang="es">Dani Martínez recibirá a dos nuevos concursantes apasionados de la música. Junto a ellos, cuatro famosos dispuestos a jugar: Grison, Ruth Lorenzo, Juan Sanguino y Carolina Iglesias. Y la actuación musical del grupo gallego Celtas Cortos.</desc>
-    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
-    <episode-num system="onscreen">S01E08</episode-num>
-  </programme>
-  <programme start="20261216234000 +0000" stop="20261217011500 +0000" channel="La1.es.scraper">
-    <title lang="es">Hitster: el juego de los grandes éxitos</title>
-    <desc lang="es">Hitster: el juego de los grandes éxitos, nuevo concurso musical con Dani Martínez. Música y humor se dan la mano en la adaptación del juego de mesa.</desc>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-  </programme>
-  <programme start="20261217011500 +0000" stop="20261217041000 +0000" channel="La1.es.scraper">
+  <programme start="20261217012200 +0000" stop="20261217042900 +0000" channel="La1.es.scraper">
     <title lang="es">La noche en 24 horas</title>
     <desc lang="es">Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.</desc>
   </programme>
-  <programme start="20261217041000 +0000" stop="20261217050000 +0000" channel="La1.es.scraper">
+  <programme start="20261217042900 +0000" stop="20261217050000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
@@ -1189,7 +1177,9 @@
   </programme>
   <programme start="20261217065000 +0000" stop="20261217093500 +0000" channel="La1.es.scraper">
     <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
+    <desc lang="es">Magazine matinal de la 1 presentado por Mónica López en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servició público para ayudar a los ciudadanos en su día a día.</desc>
+    <episode-num system="xmltv_ns">0.248.0/1</episode-num>
+    <episode-num system="onscreen">S01E249</episode-num>
   </programme>
   <programme start="20261217093500 +0000" stop="20261217135500 +0000" channel="La1.es.scraper">
     <title lang="es">Mañaneros 360</title>
@@ -1211,29 +1201,35 @@
     <title lang="es">Informativo territorial 2</title>
     <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
   </programme>
-  <programme start="20261217145000 +0000" stop="20261217164500 +0000" channel="La1.es.scraper">
+  <programme start="20261217145000 +0000" stop="20261217165000 +0000" channel="La1.es.scraper">
     <title lang="es">Directo al grano</title>
-    <desc lang="es">Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+    <desc lang="es">Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+    <episode-num system="xmltv_ns">0.248.0/1</episode-num>
+    <episode-num system="onscreen">S01E249</episode-num>
   </programme>
-  <programme start="20261217164500 +0000" stop="20261217173500 +0000" channel="La1.es.scraper">
+  <programme start="20261217165000 +0000" stop="20261217174000 +0000" channel="La1.es.scraper">
     <title lang="es">Valle Salvaje</title>
-    <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+    <desc lang="es">Mauricio se enfrenta a José Luis para defender a Rosalía. Mientras, Matilde confiesa a Victoria el miedo que la consume: teme que le arrebaten a su bebé como ocurrió con Adriana. Mercedes y Enriqueta intentan detener a Victoria antes de que sea tarde.</desc>
+    <episode-num system="xmltv_ns">0.126.0/1</episode-num>
+    <episode-num system="onscreen">S01E127</episode-num>
   </programme>
-  <programme start="20261217173500 +0000" stop="20261217183500 +0000" channel="La1.es.scraper">
+  <programme start="20261217174000 +0000" stop="20261217184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
-    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <desc lang="es">Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.</desc>
+    <episode-num system="xmltv_ns">0.970.0/1</episode-num>
+    <episode-num system="onscreen">S01E971</episode-num>
   </programme>
-  <programme start="20261217183500 +0000" stop="20261217192500 +0000" channel="La1.es.scraper">
+  <programme start="20261217184500 +0000" stop="20261217192500 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas</title>
-    <desc lang="es">Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc lang="es">Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <episode-num system="xmltv_ns">0.522.0/1</episode-num>
+    <episode-num system="onscreen">S01E523</episode-num>
   </programme>
   <programme start="20261217192500 +0000" stop="20261217195500 +0000" channel="La1.es.scraper">
     <title lang="es">Aquí la Tierra</title>
-    <desc lang="es">Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.</desc>
-  </programme>
-  <programme start="20261217192500 +0000" stop="20261217195500 +0000" channel="La1.es.scraper">
-    <title lang="es">Aquí la Tierra</title>
-    <desc lang="es">Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.</desc>
+    <desc lang="es">Magacine de naturaleza e información meteorológica.</desc>
+    <episode-num system="xmltv_ns">0.907.0/1</episode-num>
+    <episode-num system="onscreen">S01E908</episode-num>
   </programme>
   <programme start="20261217195500 +0000" stop="20261217205000 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario 2</title>
@@ -1243,24 +1239,126 @@
     <title lang="es">Deportes 2</title>
     <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
   </programme>
-  <programme start="20261217205500 +0000" stop="20261217220000 +0000" channel="La1.es.scraper">
+  <programme start="20261217205500 +0000" stop="20261217221500 +0000" channel="La1.es.scraper">
     <title lang="es">La revuelta</title>
     <desc lang="es">David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.</desc>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217235000 +0000" channel="La1.es.scraper">
+  <programme start="20261217221500 +0000" stop="20261217235000 +0000" channel="La1.es.scraper">
     <title lang="es">El perro andaluz</title>
-    <desc lang="es">Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad. Cada entrega construye un universo propio en el que el humor funciona como punto de encuentro y como herramienta para mirar la realidad desde la sátira y la crítica social.</desc>
+    <desc lang="es">Manu Sánchez inaugura la nueva temporada de ''El perro andaluz'' junto a Manuel Carrasco, que interpreta en primicia para televisión uno de sus nuevos temas. Miguel Ángel Revilla viene dispuesto a ladrar y mojarse.</desc>
+    <episode-num system="xmltv_ns">0.23.0/1</episode-num>
+    <episode-num system="onscreen">S01E24</episode-num>
   </programme>
-  <programme start="20261217235000 +0000" stop="20261218010000 +0000" channel="La1.es.scraper">
+  <programme start="20261217235000 +0000" stop="20261218012500 +0000" channel="La1.es.scraper">
     <title lang="es">El perro andaluz</title>
-    <desc lang="es">Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad. Cada entrega construye un universo propio en el que el humor funciona como punto de encuentro y como herramienta para mirar la realidad desde la sátira y la crítica social.</desc>
+    <desc lang="es">Manu Sánchez recibe a Ana Belén y Pepe Viyuela en una noche de cultura, compromiso y humor. Ana Belén repasa su trayectoria y ofrece una actuación muy especial; Viyuela habla del oficio de payaso y regala uno de sus gags. Además, monólogo, archivo, Confesionario y Consejo de Ministros.</desc>
+    <episode-num system="xmltv_ns">0.22.0/1</episode-num>
+    <episode-num system="onscreen">S01E23</episode-num>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218050000 +0000" channel="La1.es.scraper">
+  <programme start="20261218012500 +0000" stop="20261218014500 +0000" channel="La1.es.scraper">
+    <title lang="es">Making of Desposados</title>
+    <desc lang="es">''Making of'' del largometraje ''Desposados'', dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.</desc>
+  </programme>
+  <programme start="20261218014500 +0000" stop="20261218050000 +0000" channel="La1.es.scraper">
+    <title lang="es">Noticias 24H</title>
+    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+  </programme>
+  <programme start="20261218014500 +0000" stop="20261218050000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218065000 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario Matinal</title>
     <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
+  </programme>
+  <programme start="20261218065000 +0000" stop="20261218093500 +0000" channel="La1.es.scraper">
+    <title lang="es">La hora de La 1: La hora de la actualidad</title>
+    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
+  </programme>
+  <programme start="20261218093500 +0000" stop="20261218135500 +0000" channel="La1.es.scraper">
+    <title lang="es">Mañaneros 360</title>
+    <desc lang="es">Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.</desc>
+  </programme>
+  <programme start="20261218135500 +0000" stop="20261218143000 +0000" channel="La1.es.scraper">
+    <title lang="es">Telediario 1</title>
+    <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
+  </programme>
+  <programme start="20261218143000 +0000" stop="20261218143500 +0000" channel="La1.es.scraper">
+    <title lang="es">Deportes 1</title>
+    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
+  </programme>
+  <programme start="20261218143500 +0000" stop="20261218144000 +0000" channel="La1.es.scraper">
+    <title lang="es">El tiempo</title>
+    <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
+  </programme>
+  <programme start="20261218144000 +0000" stop="20261218145000 +0000" channel="La1.es.scraper">
+    <title lang="es">Informativo territorial 2</title>
+    <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
+  </programme>
+  <programme start="20261218145000 +0000" stop="20261218165000 +0000" channel="La1.es.scraper">
+    <title lang="es">Directo al grano</title>
+    <desc lang="es">Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+  </programme>
+  <programme start="20261218165000 +0000" stop="20261218174000 +0000" channel="La1.es.scraper">
+    <title lang="es">Valle Salvaje</title>
+    <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+  </programme>
+  <programme start="20261218174000 +0000" stop="20261218184500 +0000" channel="La1.es.scraper">
+    <title lang="es">La Promesa</title>
+    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+  </programme>
+  <programme start="20261218184500 +0000" stop="20261218192500 +0000" channel="La1.es.scraper">
+    <title lang="es">Malas lenguas</title>
+    <desc lang="es">Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+  </programme>
+  <programme start="20261218192500 +0000" stop="20261218195500 +0000" channel="La1.es.scraper">
+    <title lang="es">Aquí la Tierra</title>
+    <desc lang="es">Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.</desc>
+  </programme>
+  <programme start="20261218195500 +0000" stop="20261218205000 +0000" channel="La1.es.scraper">
+    <title lang="es">Telediario 2</title>
+    <desc lang="es">Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.</desc>
+  </programme>
+  <programme start="20261218205000 +0000" stop="20261218205500 +0000" channel="La1.es.scraper">
+    <title lang="es">Deportes 2</title>
+    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
+  </programme>
+  <programme start="20261218205500 +0000" stop="20261218210000 +0000" channel="La1.es.scraper">
+    <title lang="es">La suerte en tus manos</title>
+    <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218220500 +0000" channel="La1.es.scraper">
+    <title lang="es">El año en que naciste</title>
+    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+  </programme>
+  <programme start="20261218220500 +0000" stop="20261218230500 +0000" channel="La1.es.scraper">
+    <title lang="es">El año en que naciste</title>
+    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+  </programme>
+  <programme start="20261218230500 +0000" stop="20261219001000 +0000" channel="La1.es.scraper">
+    <title lang="es">El año en que naciste</title>
+    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+  </programme>
+  <programme start="20261219001000 +0000" stop="20261219011000 +0000" channel="La1.es.scraper">
+    <title lang="es">Viaje al centro de la tele</title>
+    <desc lang="es">Primera parte de un viaje a través del archivo de TVE en su 70º aniversario, en el que podemos ver las mejores actuaciones emitidas en televisión española en la década de los 80,.</desc>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+  </programme>
+  <programme start="20261219011000 +0000" stop="20261219020000 +0000" channel="La1.es.scraper">
+    <title lang="es">Viaje al centro de la tele</title>
+    <desc lang="es">Una mirada al pasado para recuperar alguno de los mejores momentos de la historia de Televisión Española. La nostalgia, el humor y la ironía son los ingredientes principales de un formato amenizado por el grafismo y las viñetas inconfundibles de Antonio Fraguas Forges.</desc>
+    <episode-num system="xmltv_ns">0.15.0/1</episode-num>
+    <episode-num system="onscreen">S01E16</episode-num>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219025500 +0000" channel="La1.es.scraper">
+    <title lang="es">Viaje al centro de la tele</title>
+    <desc lang="es">Una mirada al pasado para recuperar alguno de los mejores momentos de la historia de Televisión Española. La nostalgia, el humor y la ironía son los ingredientes principales de un formato amenizado por el grafismo y las viñetas inconfundibles de Antonio Fraguas Forges.</desc>
+    <episode-num system="xmltv_ns">0.12.0/1</episode-num>
+    <episode-num system="onscreen">S01E13</episode-num>
+  </programme>
+  <programme start="20261219025500 +0000" stop="20261219050000 +0000" channel="La1.es.scraper">
+    <title lang="es">Noticias 24H</title>
+    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
 </tv>
