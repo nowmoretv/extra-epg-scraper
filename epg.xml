@@ -1163,57 +1163,35 @@
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261218014500 +0000" stop="20261218050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261218050000 +0000" stop="20261218065000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
-  </programme>
-  <programme start="20261218065000 +0000" stop="20261218093500 +0000" channel="La1.es.scraper">
-    <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
-  </programme>
-  <programme start="20261218093500 +0000" stop="20261218135500 +0000" channel="La1.es.scraper">
-    <title lang="es">Mañaneros 360</title>
-    <desc lang="es">Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.</desc>
-  </programme>
-  <programme start="20261218135500 +0000" stop="20261218143000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1</title>
-    <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
-  </programme>
-  <programme start="20261218143000 +0000" stop="20261218143500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261218143500 +0000" stop="20261218144000 +0000" channel="La1.es.scraper">
-    <title lang="es">El tiempo</title>
-    <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
-  </programme>
-  <programme start="20261218144000 +0000" stop="20261218145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Informativo territorial 2</title>
-    <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
-  </programme>
-  <programme start="20261218145000 +0000" stop="20261218165000 +0000" channel="La1.es.scraper">
+  <programme start="20261218144900 +0000" stop="20261218165500 +0000" channel="La1.es.scraper">
     <title lang="es">Directo al grano</title>
-    <desc lang="es">Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
+    <desc lang="es">Magacine de actualidad social y política con secciones de humor y de verificación de noticias falsas.</desc>
+    <episode-num system="xmltv_ns">0.249.0/1</episode-num>
+    <episode-num system="onscreen">S01E250</episode-num>
   </programme>
-  <programme start="20261218165000 +0000" stop="20261218174000 +0000" channel="La1.es.scraper">
+  <programme start="20261218165500 +0000" stop="20261218174000 +0000" channel="La1.es.scraper">
     <title lang="es">Valle Salvaje</title>
-    <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+    <desc lang="es">Bárbara afronta sola el parto de Matilde en unos momentos de máxima tensión. Mientras, la crisis provocada por Hernando y Manuela resquebraja la relación entre Francisco y Pepa. Por otro lado, Alejo deja sin palabras al marqués con su condición para recuperar la planta….</desc>
+    <episode-num system="xmltv_ns">0.127.0/1</episode-num>
+    <episode-num system="onscreen">S01E128</episode-num>
   </programme>
   <programme start="20261218174000 +0000" stop="20261218184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
     <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <episode-num system="xmltv_ns">0.971.0/1</episode-num>
+    <episode-num system="onscreen">S01E972</episode-num>
   </programme>
   <programme start="20261218184500 +0000" stop="20261218192500 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas</title>
-    <desc lang="es">Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc lang="es">Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <episode-num system="xmltv_ns">0.523.0/1</episode-num>
+    <episode-num system="onscreen">S01E524</episode-num>
   </programme>
   <programme start="20261218192500 +0000" stop="20261218195500 +0000" channel="La1.es.scraper">
     <title lang="es">Aquí la Tierra</title>
-    <desc lang="es">Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.</desc>
+    <desc lang="es">Magacine de naturaleza e información meteorológica.</desc>
+    <episode-num system="xmltv_ns">0.908.0/1</episode-num>
+    <episode-num system="onscreen">S01E909</episode-num>
   </programme>
   <programme start="20261218195500 +0000" stop="20261218205000 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario 2</title>
@@ -1229,15 +1207,21 @@
   </programme>
   <programme start="20261218210000 +0000" stop="20261218220500 +0000" channel="La1.es.scraper">
     <title lang="es">El año en que naciste</title>
-    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+    <desc lang="es">Viajamos a 1954 de la mano de Carlos del Amor junto a Josema Yuste y Juan Antonio Corbalán. Gracias a los archivos del NO-DO y de RTVE viajaremos a la época en la que España empezó a salir del aislamiento y los automóviles cobraban protagonismo en las ciudades.</desc>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
   </programme>
   <programme start="20261218220500 +0000" stop="20261218230500 +0000" channel="La1.es.scraper">
     <title lang="es">El año en que naciste</title>
-    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+    <desc lang="es">Viajamos a 1965 de la mano de Carlos del Amor, acompañado por José Mota y Elvira Mínguez. Recordaremos su infancia y los juguetes que recibían por Reyes. 1965 es el año de la guerra de Vietnam, y de la llegada de los Beatles a España.</desc>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <episode-num system="onscreen">S01E07</episode-num>
   </programme>
   <programme start="20261218230500 +0000" stop="20261219001000 +0000" channel="La1.es.scraper">
     <title lang="es">El año en que naciste</title>
-    <desc lang="es">Un viaje personal e histórico en el que dos personajes populares redescubren el pasado a partir del visionado de imágenes archivo. A través de sus recuerdos, de las imágenes de NO-DO y del archivo de RTVE, reconstruimos cómo era la España sin libertades de Franco.</desc>
+    <desc lang="es">Alejandro Amenábar y Eva Amaral regresan a 1972, el año del nacimiento del ''Un, dos, tres'', de los Juegos de Múnich y de una España aún franquista. De la mano de Carlos del Amor, un recorrido entre memoria, televisión, música, cine y recuerdos personales.</desc>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <episode-num system="onscreen">S01E08</episode-num>
   </programme>
   <programme start="20261219001000 +0000" stop="20261219011000 +0000" channel="La1.es.scraper">
     <title lang="es">Viaje al centro de la tele</title>
@@ -1261,10 +1245,6 @@
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
-  <programme start="20261219025500 +0000" stop="20261219050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
   <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
@@ -1283,15 +1263,19 @@
   </programme>
   <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="La1.es.scraper">
     <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Una mirada al pasado para recuperar alguno de los mejores momentos de la historia de Televisión Española. La nostalgia, el humor y la ironía son los ingredientes principales de un formato amenizado por el grafismo y las viñetas inconfundibles de Antonio Fraguas Forges.</desc>
+    <desc lang="es">''Viaje al centro de la tele'' quiere que rememoremos los programas que nos marcaron cuando éramos pequeños. El programa de archivo de RTVE hará un meticuloso repaso a los programas que coparon la pequeña pantalla durante nuestra infancia desde la década de los 60.</desc>
+    <episode-num system="xmltv_ns">0.9.0/1</episode-num>
+    <episode-num system="onscreen">S01E10</episode-num>
   </programme>
   <programme start="20261219110000 +0000" stop="20261219120500 +0000" channel="La1.es.scraper">
-    <title lang="es">Viaje al centro de la tele</title>
-    <desc lang="es">Una mirada al pasado para recuperar alguno de los mejores momentos de la historia de Televisión Española. La nostalgia, el humor y la ironía son los ingredientes principales de un formato amenizado por el grafismo y las viñetas inconfundibles de Antonio Fraguas Forges.</desc>
+    <title lang="es">Viaje al centro de la tele exprés</title>
+    <desc lang="es">Una cuidada selección de los mejores artistas, en todos los estilos, que han triunfado en nuestro país desde el continente americano, centrándonos en aquellos que cantan en castellano o portugués: Maluma, Thalia, Silvio Rodríguez, Maná, Becky G., etc.</desc>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
   </programme>
   <programme start="20261219120500 +0000" stop="20261219135500 +0000" channel="La1.es.scraper">
     <title lang="es">D Corazón</title>
-    <desc lang="es">Anne Igartiburu y Javier de Hoyos hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.</desc>
+    <desc lang="es">Anne Igartiburu y Javi Hoyos hacen un repaso a la actualidad de la crónica social, con los nombres propios más importantes de la semana y estando en directo en todos los acontecimientos y eventos que se produzcan.</desc>
   </programme>
   <programme start="20261219135500 +0000" stop="20261219144500 +0000" channel="La1.es.scraper">
     <title lang="es">Telediario 1 Fin de Semana</title>
@@ -1305,15 +1289,19 @@
     <title lang="es">La suerte en tus manos</title>
     <desc lang="es">Emisión en directo de los sorteos de la Lotería Primitiva y la Lotería Nacional. La Primitiva es el juego más popular de las Loterías y Apuestas del Estado, mientras que la Nacional se basa en el sistema de décimos de cinco números.</desc>
   </programme>
-  <programme start="20261219145500 +0000" stop="20261219163500 +0000" channel="La1.es.scraper">
-    <title lang="es">Cine</title>
-    <desc lang="es">Cine</desc>
+  <programme start="20261219145500 +0000" stop="20261219163000 +0000" channel="La1.es.scraper">
+    <title lang="es">La madre del novio</title>
+    <desc lang="es">Charlotte y Kevin son el uno para el otro y planean pasar el resto de sus vidas juntos. Pero antes de la boda, Charlotte tiene que conocer a la madre de Kevin, Viola, una egocéntrica estrella de la televisión a quien la cadena acaba de 'retirar' para dar paso a nuevos rostros. Viola no piensa perder a su único hijo y decide convertirse en la peor pesadilla de Charlotte, dando un nuevo giro al concepto de suegra. Pero Viola no cuenta con que Charlotte vaya a entrar también en el juego. La batalla por ganar a Kevin promete ser muy imaginativa. Tras quince años de ausencia, Jane Fonda se suma al reparto de la película de Robert Luketic ("Una rubia muy legal") en un duelo femenino con Jennifer López ("Una vida por delante", "Shall we Dance? (¿Bailamos?)").</desc>
   </programme>
-  <programme start="20261219163500 +0000" stop="20261219182500 +0000" channel="La1.es.scraper">
-    <title lang="es">Cine</title>
-    <desc lang="es">Cine</desc>
+  <programme start="20261219163000 +0000" stop="20261219181500 +0000" channel="La1.es.scraper">
+    <title lang="es">El Príncipe y yo</title>
+    <desc lang="es">Esta entretenida comedia romántica, basada en hechos reales, fue dirigida por Martha Coolidge. En una universidad de Wisconsin, Paige Morgan (Julia Stiles), la hija de un granjero, se siente intrigada por un extraño estudiante danés de intercambio, Eddie (Luke Mably), del cual se enamora y que resultará ser un príncipe danés.</desc>
   </programme>
-  <programme start="20261219182500 +0000" stop="20261219195500 +0000" channel="La1.es.scraper">
+  <programme start="20261219163000 +0000" stop="20261219181500 +0000" channel="La1.es.scraper">
+    <title lang="es">El Príncipe y yo</title>
+    <desc lang="es">Esta entretenida comedia romántica, basada en hechos reales, fue dirigida por Martha Coolidge. En una universidad de Wisconsin, Paige Morgan (Julia Stiles), la hija de un granjero, se siente intrigada por un extraño estudiante danés de intercambio, Eddie (Luke Mably), del cual se enamora y que resultará ser un príncipe danés.</desc>
+  </programme>
+  <programme start="20261219181500 +0000" stop="20261219195500 +0000" channel="La1.es.scraper">
     <title lang="es">Cosas nuestras</title>
     <desc lang="es">Formato presentado por Ana Hinestrosa y Aitor Albizua que quiere convertirse en una cita imprescindible para los espectadores en la que encontrarán actualidad y entretenimiento de calidad. Un punto de encuentro para compartir, descubrir y entender lo que ocurre a nuestro alrededor.</desc>
   </programme>
@@ -1329,15 +1317,19 @@
     <title lang="es">Informe Semanal</title>
     <desc lang="es">El programa más veterano de la televisión nacional, y el más antiguo de su género en Europa, ofrece la emisión de reportajes de la actualidad internacional, nacional, social o cultural. A veces, los reportajes pueden llegar a tener hasta media hora de duración.</desc>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261220010000 +0000" channel="La1.es.scraper">
+  <programme start="20261219210000 +0000" stop="20261220012000 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas Noche</title>
     <desc lang="es">Jesús Cintora presenta este magacín de actualidad en su versión nocturna y de fin de semana, donde, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220022500 +0000" channel="La1.es.scraper">
-    <title lang="es">Cine</title>
-    <desc lang="es">Cine</desc>
+  <programme start="20261220012000 +0000" stop="20261220013500 +0000" channel="La1.es.scraper">
+    <title lang="es">Making of Desposados</title>
+    <desc lang="es">''Making of'' del largometraje ''Desposados'', dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.</desc>
   </programme>
-  <programme start="20261220022500 +0000" stop="20261220050000 +0000" channel="La1.es.scraper">
+  <programme start="20261220013500 +0000" stop="20261220050000 +0000" channel="La1.es.scraper">
+    <title lang="es">Noticias 24H</title>
+    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
