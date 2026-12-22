@@ -1118,47 +1118,7 @@
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261222045900 +0000" stop="20261222070000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
-  </programme>
-  <programme start="20261222070000 +0000" stop="20261222123000 +0000" channel="La1.es.scraper">
-    <title lang="es">Sorteo Extraordinario Lotería de Navidad</title>
-    <desc lang="es">El Sorteo Extraordinario de Navidad da el pistoletazo de salida a las fiestas. Se trata de la lotería con mayor tradición en España y cuenta con un altísimo nivel de participación. El evento tiene lugar, como en los últimos años, en el Teatro Real de Madrid.</desc>
-  </programme>
-  <programme start="20261222123000 +0000" stop="20261222135500 +0000" channel="La1.es.scraper">
-    <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
-  </programme>
-  <programme start="20261222135500 +0000" stop="20261222143000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1</title>
-    <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
-  </programme>
-  <programme start="20261222143000 +0000" stop="20261222143500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261222143500 +0000" stop="20261222144000 +0000" channel="La1.es.scraper">
-    <title lang="es">El tiempo</title>
-    <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
-  </programme>
-  <programme start="20261222144000 +0000" stop="20261222145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Informativo territorial 2</title>
-    <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
-  </programme>
-  <programme start="20261222145000 +0000" stop="20261222165000 +0000" channel="La1.es.scraper">
-    <title lang="es">Directo al grano</title>
-    <desc lang="es">Magacine de actualidad social y política con secciones de humor y de verificación de noticias falsas.</desc>
-    <episode-num system="xmltv_ns">0.251.0/1</episode-num>
-    <episode-num system="onscreen">S01E252</episode-num>
-  </programme>
-  <programme start="20261222165000 +0000" stop="20261222174000 +0000" channel="La1.es.scraper">
-    <title lang="es">Valle Salvaje</title>
-    <desc lang="es">Mercedes regresa del pueblo con Pedrito, pero el niño vuelve profundamente afectado por algo que ha visto. Mientras, la historia de la planta llega por fin a su desenlace. Y cuando nadie lo espera, la Casa Pequeña sufre un ataque… ¿quién está detrás?.</desc>
-    <episode-num system="xmltv_ns">0.129.0/1</episode-num>
-    <episode-num system="onscreen">S01E130</episode-num>
-  </programme>
-  <programme start="20261222174000 +0000" stop="20261222184500 +0000" channel="La1.es.scraper">
+  <programme start="20261222174300 +0000" stop="20261222184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
     <desc lang="es">Curro no le puede contar a Ángela la verdad, aunque le asegura que jamás le ha sido infiel, y que, por supuesto, no mató a Trini. Pero no completa todos los huecos de la historia y Ángela se decepciona profundamente: no volverá a pedirle explicaciones.</desc>
     <episode-num system="xmltv_ns">0.973.0/1</episode-num>
@@ -1166,7 +1126,9 @@
   </programme>
   <programme start="20261222184500 +0000" stop="20261222192500 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas</title>
-    <desc lang="es">Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc lang="es">Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <episode-num system="xmltv_ns">0.525.0/1</episode-num>
+    <episode-num system="onscreen">S01E526</episode-num>
   </programme>
   <programme start="20261222192500 +0000" stop="20261222195500 +0000" channel="La1.es.scraper">
     <title lang="es">Aquí la Tierra</title>
@@ -1205,10 +1167,6 @@
     <desc lang="es">Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.</desc>
   </programme>
   <programme start="20261223035500 +0000" stop="20261223050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
@@ -1255,6 +1213,10 @@
   <programme start="20261223165000 +0000" stop="20261223174000 +0000" channel="La1.es.scraper">
     <title lang="es">Valle Salvaje</title>
     <desc lang="es">Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.</desc>
+  </programme>
+  <programme start="20261223174000 +0000" stop="20261223184500 +0000" channel="La1.es.scraper">
+    <title lang="es">La Promesa</title>
+    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
   </programme>
   <programme start="20261223174000 +0000" stop="20261223184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
