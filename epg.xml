@@ -33,11 +33,6 @@
   <channel id="La1.es.scraper">
     <display-name>La 1</display-name>
   </channel>
-  <programme start="20261222223000 +0000" stop="20261223000000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">NHL: TORONTO - WASHINGTON</title>
-    <desc lang="hr">TORONTO - WASHINGTON</desc>
-    <category lang="hr">Hokej na ledu</category>
-  </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">LIGA PRVAKA: SAŽETAK</title>
     <desc lang="hr">SAŽETAK</desc>
@@ -99,9 +94,9 @@
     <category lang="hr">Emisija</category>
   </programme>
   <programme start="20261223170000 +0000" stop="20261223190000 +0000" channel="ArenaSport1.hr.scraper">
-    <title lang="hr">ABA2 LIGA: ŠENČUR - BORAC</title>
-    <desc lang="hr">ŠENČUR - BORAC</desc>
-    <category lang="hr">Košarka</category>
+    <title lang="hr">EUROPSKO PRVENSTVO Ž: FINALE</title>
+    <desc lang="hr">FINALE</desc>
+    <category lang="hr">Rukomet</category>
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">ABA2 LIGA: ZLATIBOR - VIRTUS ZG</title>
@@ -201,11 +196,6 @@
   <programme start="20261224220000 +0000" stop="20261225000000 +0000" channel="ArenaSport1.hr.scraper">
     <title lang="hr">PREMIER LEAGUE: CHELSEA - ASTON VILLA</title>
     <desc lang="hr">CHELSEA - ASTON VILLA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261222213000 +0000" stop="20261223000000 +0000" channel="ArenaSport2.hr.scraper">
-    <title lang="hr">COPA DEL REY: CARTAGENA - SEVILLA</title>
-    <desc lang="hr">CARTAGENA - SEVILLA</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223013000 +0000" channel="ArenaSport2.hr.scraper">
@@ -342,11 +332,6 @@
     <title lang="hr">COPA DEL REY: AROSA - ATLETICO MADRID</title>
     <desc lang="hr">AROSA - ATLETICO MADRID</desc>
     <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ArenaSport3.hr.scraper">
-    <title lang="hr">EMISIJA: NEUSPJEH PRVAKA</title>
-    <desc lang="hr">NEUSPJEH PRVAKA</desc>
-    <category lang="hr">Emisija</category>
   </programme>
   <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="ArenaSport3.hr.scraper">
     <title lang="hr">FRANCUSKA LIGA: PSG - PARIS FC</title>
@@ -503,11 +488,6 @@
     <desc lang="hr">NEUSPJEH PRVAKA</desc>
     <category lang="hr">Emisija</category>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ArenaSport4.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: PRO RECCO - RADNIČKI</title>
-    <desc lang="hr">PRO RECCO - RADNIČKI</desc>
-    <category lang="hr">Vaterpolo</category>
-  </programme>
   <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="ArenaSport4.hr.scraper">
     <title lang="hr">ABA LIGA: BOSNA - SPARTAK</title>
     <desc lang="hr">BOSNA - SPARTAK</desc>
@@ -643,11 +623,6 @@
     <desc lang="hr">JADRAN HN - HANNOVER</desc>
     <category lang="hr">Vaterpolo</category>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ArenaSport5.hr.scraper">
-    <title lang="hr">RUMUNJSKA LIGA: UTA ARAD - U.CLUJ</title>
-    <desc lang="hr">UTA ARAD - U.CLUJ</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261222230000 +0000" stop="20261223140000 +0000" channel="ArenaSport5.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -713,11 +688,6 @@
     <desc lang="hr">PETROLUL - VOLUNTARI</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ArenaSport6.hr.scraper">
-    <title lang="hr">POLJSKA LIGA: WISLA PLOCK - RAKOW</title>
-    <desc lang="hr">WISLA PLOCK - RAKOW</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
   <programme start="20261222230000 +0000" stop="20261223140000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -781,11 +751,6 @@
   <programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="ArenaSport6.hr.scraper">
     <title lang="hr">POLJSKA LIGA: KORONA - JAGIELLONIA</title>
     <desc lang="hr">KORONA - JAGIELLONIA</desc>
-    <category lang="hr">Nogomet</category>
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261223000000 +0000" channel="ArenaSport7.hr.scraper">
-    <title lang="hr">LIGA PRVAKA: NAPOLI - CLUB BRUGGE</title>
-    <desc lang="hr">NAPOLI - CLUB BRUGGE</desc>
     <category lang="hr">Nogomet</category>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="ArenaSport7.hr.scraper">
@@ -943,11 +908,6 @@
     <desc lang="hr">VILLAREAL - SABAH</desc>
     <category lang="hr">Nogomet</category>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ArenaSport8.hr.scraper">
-    <title lang="hr">DOKUMENTARNI FILM: KENNY</title>
-    <desc lang="hr">KENNY</desc>
-    <category lang="hr">Dokumentarni film</category>
-  </programme>
   <programme start="20261222230000 +0000" stop="20261223010000 +0000" channel="ArenaSport8.hr.scraper">
     <title lang="hr">IBO SUPER WELTERWEIGHT WORLD CHAMPIONSHIP: LIMA - KOOPMAN</title>
     <desc lang="hr">LIMA - KOOPMAN</desc>
@@ -1083,11 +1043,6 @@
     <desc lang="hr">LET THEM WEAR TOWELS</desc>
     <category lang="hr">Dokumentarni film</category>
   </programme>
-  <programme start="20261221230000 +0000" stop="20261222230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
-  </programme>
   <programme start="20261222230000 +0000" stop="20261223230000 +0000" channel="ArenaSport9.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
@@ -1099,11 +1054,6 @@
     <category lang="hr">Najava programa</category>
   </programme>
   <programme start="20261223230000 +0000" stop="20261224230000 +0000" channel="ArenaSport9.hr.scraper">
-    <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
-    <desc lang="hr">NAJAVA PROGRAMA</desc>
-    <category lang="hr">Najava programa</category>
-  </programme>
-  <programme start="20261221230000 +0000" stop="20261222230000 +0000" channel="ArenaSport10.hr.scraper">
     <title lang="hr">NAJAVA: NAJAVA PROGRAMA</title>
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
@@ -1123,65 +1073,17 @@
     <desc lang="hr">NAJAVA PROGRAMA</desc>
     <category lang="hr">Najava programa</category>
   </programme>
-  <programme start="20261223035900 +0000" stop="20261223050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223073000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario Matinal</title>
-    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
-  </programme>
-  <programme start="20261223073000 +0000" stop="20261223085500 +0000" channel="La1.es.scraper">
-    <title lang="es">La hora de La 1: La hora de la actualidad</title>
-    <desc lang="es">Magazine matinal de la 1 presentado por Mónica López en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servició público para ayudar a los ciudadanos en su día a día.</desc>
-    <episode-num system="xmltv_ns">0.252.0/1</episode-num>
-    <episode-num system="onscreen">S01E253</episode-num>
-  </programme>
-  <programme start="20261223085500 +0000" stop="20261223120000 +0000" channel="La1.es.scraper">
-    <title lang="es">Especial informativo Constitución de las Cortes</title>
-    <desc lang="es">Los servicios informativos de Televisión Española siguen en directo la constitución del Congreso y del Senado en la víspera de Nochebuena, día en que arranca formalmente la XVI legislatura.</desc>
-  </programme>
-  <programme start="20261223120000 +0000" stop="20261223135500 +0000" channel="La1.es.scraper">
-    <title lang="es">Mañaneros 360</title>
-    <desc lang="es">Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.</desc>
-  </programme>
-  <programme start="20261223135500 +0000" stop="20261223143000 +0000" channel="La1.es.scraper">
-    <title lang="es">Telediario 1</title>
-    <desc lang="es">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223143500 +0000" channel="La1.es.scraper">
-    <title lang="es">Deportes 1</title>
-    <desc lang="es">Actualidad deportiva diaria nacional e internacional.</desc>
-  </programme>
-  <programme start="20261223143500 +0000" stop="20261223144000 +0000" channel="La1.es.scraper">
-    <title lang="es">El tiempo</title>
-    <desc lang="es">La mejor manera de enterarse de la previsión meteorológica para los próximos días. La información del tiempo de TVE es un clásico de la historia audiovisual española. Avalada por el Instituto Nacional de Meteorología, goza de un alto nivel de acierto.</desc>
-  </programme>
-  <programme start="20261223144000 +0000" stop="20261223145000 +0000" channel="La1.es.scraper">
-    <title lang="es">Informativo territorial 2</title>
-    <desc lang="es">Desconexión de cada uno de los centros territoriales de TVE que incluye la emisión de su informativo. Cada una de las comunidades autónomas tiene su propia delegación de RTVE, a través de la cual se informa de los problemas más cercanos para el ciudadano.</desc>
-  </programme>
-  <programme start="20261223145000 +0000" stop="20261223165000 +0000" channel="La1.es.scraper">
-    <title lang="es">Directo al grano</title>
-    <desc lang="es">Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.</desc>
-  </programme>
-  <programme start="20261223165000 +0000" stop="20261223174000 +0000" channel="La1.es.scraper">
-    <title lang="es">Valle Salvaje</title>
-    <desc lang="es">Pedrito no logra superar lo vivido en el pueblo y Bárbara, rota, confiesa que teme no saber cómo ayudar a su hermano. Mientras, Luisa reprocha a Alejo haber recurrido a don Hernando para conseguir el título. Y Manuela sigue pagando el precio de la caída de su padre….</desc>
-    <episode-num system="xmltv_ns">0.130.0/1</episode-num>
-    <episode-num system="onscreen">S01E131</episode-num>
-  </programme>
-  <programme start="20261223174000 +0000" stop="20261223184500 +0000" channel="La1.es.scraper">
+  <programme start="20261223174500 +0000" stop="20261223184500 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
-    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+    <desc lang="es">Curro vuelve libre a La Promesa. El reencuentro con Ángela es cariñoso, aunque ella sigue sin confiar en él tras tantas mentiras. Algo se ha roto entre ellos.</desc>
+    <episode-num system="xmltv_ns">0.974.0/1</episode-num>
+    <episode-num system="onscreen">S01E975</episode-num>
   </programme>
   <programme start="20261223184500 +0000" stop="20261223192500 +0000" channel="La1.es.scraper">
     <title lang="es">Malas lenguas</title>
-    <desc lang="es">Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc lang="es">Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <episode-num system="xmltv_ns">0.526.0/1</episode-num>
+    <episode-num system="onscreen">S01E527</episode-num>
   </programme>
   <programme start="20261223192500 +0000" stop="20261223195500 +0000" channel="La1.es.scraper">
     <title lang="es">Aquí la Tierra</title>
@@ -1199,11 +1101,15 @@
   </programme>
   <programme start="20261223205500 +0000" stop="20261223221500 +0000" channel="La1.es.scraper">
     <title lang="es">La revuelta</title>
-    <desc lang="es">David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.</desc>
+    <desc lang="es">El director Javier Fesser presenta su nueva película, ''Perfectos conocidos'', y DJ Barret hace una demostración de scratch en ''La Revuelta''.</desc>
+    <episode-num system="xmltv_ns">0.367.0/1</episode-num>
+    <episode-num system="onscreen">S01E368</episode-num>
   </programme>
   <programme start="20261223221500 +0000" stop="20261223234000 +0000" channel="La1.es.scraper">
     <title lang="es">Hitster: el juego de los grandes éxitos</title>
-    <desc lang="es">Dos equipos formados por dos famosos y un concursante anónimo competirán en diferentes pruebas musicales para ser los primeros en completar correctamente una línea temporal de grandes éxitos.</desc>
+    <desc lang="es">''Hitster: el juego de los grandes éxitos'', nuevo concurso musical con Dani Martínez. Música y humor se dan la mano en la adaptación del juego de mesa.</desc>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
   </programme>
   <programme start="20261223234000 +0000" stop="20261224011500 +0000" channel="La1.es.scraper">
     <title lang="es">Hitster: el juego de los grandes éxitos</title>
@@ -1214,10 +1120,6 @@
   <programme start="20261224011500 +0000" stop="20261224041000 +0000" channel="La1.es.scraper">
     <title lang="es">La noche en 24 horas</title>
     <desc lang="es">Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.</desc>
-  </programme>
-  <programme start="20261224041000 +0000" stop="20261224050000 +0000" channel="La1.es.scraper">
-    <title lang="es">Noticias 24H</title>
-    <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
   </programme>
   <programme start="20261224041000 +0000" stop="20261224050000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
@@ -1267,6 +1169,10 @@
     <title lang="es">La Promesa</title>
     <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
   </programme>
+  <programme start="20261224174000 +0000" stop="20261224183500 +0000" channel="La1.es.scraper">
+    <title lang="es">La Promesa</title>
+    <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
+  </programme>
   <programme start="20261224183500 +0000" stop="20261224193000 +0000" channel="La1.es.scraper">
     <title lang="es">La Promesa</title>
     <desc lang="es">1913. Manuel, el hijo de los Marqueses, es salvado por Jana. El Marqués le ofrece una recompensa económica, pero ella solo quiere trabajo en el Palacio y tiene un motivo claro: hacer justicia a su madre asesinada e investigar el paradero de su hermano.</desc>
@@ -1308,5 +1214,9 @@
   <programme start="20261225041500 +0000" stop="20261225050000 +0000" channel="La1.es.scraper">
     <title lang="es">Noticias 24H</title>
     <desc lang="es">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225065000 +0000" channel="La1.es.scraper">
+    <title lang="es">Telediario Matinal</title>
+    <desc lang="es">Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
   </programme>
 </tv>
